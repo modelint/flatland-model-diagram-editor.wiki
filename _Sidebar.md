@@ -15,3 +15,7 @@
 * [padding](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
 
 ### Nodes section
+
+* [padding](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
+
+
