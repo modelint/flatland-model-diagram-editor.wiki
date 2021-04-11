@@ -4,11 +4,11 @@ A `presentation` provides a predefined set of line, text, fill and other styles 
 
 #### Syntax
 
-presentation <presentation_name>
+	presentation <presentation_name>
 
 #### Example
 
-presentation default
+	presentation default
 
 #### Current support
 Flatland currently supports the `default` presentation only.
