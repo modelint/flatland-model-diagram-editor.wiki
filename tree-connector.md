@@ -49,7 +49,7 @@ If you want a tree connector branch to be placed more precisely, you can use a r
 	connectors
 	    +R1 : b|Aircraft { t|Helicopter, t|Fixed Wing } { l|Hybrid Wing : L4 }
 
-![](210%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/210-connectors.png]]
 
 Here we have specified two groups of leaf stems, each on its own branch. The first branch always includes the trunk node. Each subsequent leaf group constitutes another branch.
 
@@ -70,7 +70,7 @@ There is another way to precisely place a branch without interpolation or an exp
 	connectors
 	    -R1 : r|Aircraft { b-1|Helicopter>, l|Fixed Wing, l|Hybrid Wing, l|X Wing }
 
-![](220%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/220-connectors.png]]
 
 By placing one leaf stem (and only one) in a leaf stem group orthogonal to the others in the same group, you can use the anchor point to project the branch line segment. We say that the stem *grafts* from the anchor point. We indicate the grafting point with the `>` symbol. Note its placement at the end of the `Helicopter` leaf stem. In this case, the `Helicopter` leaf stem extends from the bottom face which is 90 degrees away from the horizontal leaf stems attached to the left faces of the other leaf nodes. If you use a graft, you must not supply a lane placement in the same leaf group. They are mutually exclusive specifications.
 
@@ -89,7 +89,7 @@ It is possible to floating stem opposite a grafted stem on the same branch. Here
 	    -R1 : b|Aircraft { r|Helicopter>, t|Fixed Wing, t|Hybrid
 	 Wing, b+1|X Wing, l*|Tie Fighter } // All on same line
 
- ![](230%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/230-connectors.png]]
 
 Here we see that the `Tie Fighter` node is directly across from the `Helicopter` node on the same branch. The branch is grafted from the leaf stem as indicated by the `>` grafting symbol. The `Tie Fighter` leaf stem specifies a floating `*` anchor which means that the branch attaches wherever it intersects the `Tie Fighter` node face. Within a leaf group you may specify at most one graft and, if there is a graft, at most one floating anchor on whatever node is on the opposite side of the branch.
 
@@ -108,6 +108,6 @@ In this next example, we combine the many types of branches in a single tree con
 	    -R1 : b|Aircraft { t|Helicopter } { l|Fixed Wing : L3R-1 } 
 	{ l|Hybrid Wing>, b|X Wing, b|Tie Fighter } // all on same line
 
-![](240%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/240-connectors.png]]
 
 The first branch, with the `Aicraft` and `Helicopter` node is interpolated since there is no other guidance as to where to place the branch. The second is a rut branch as indicated by the lane placement specification in lane 3, rut -1. The final branch is grafted from the `Hybrid Wing` node as indicated by the `>` grafting stem symbol.
