@@ -1,3 +1,5 @@
+# Home
+
 * [Home](https://github.com/modelint/flatland-model-diagram-editor)
 
 ## Intro
