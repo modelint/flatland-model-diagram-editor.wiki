@@ -16,7 +16,7 @@ If you would like metadata such as author, title, version and so forth displayed
 
 A frame is a set of metadata fields positioned and sized for a given sheet size. So the sheet size you specify influences how the frame field positions are scaled. A frame may also include a title block which borders a set of boxed fields. This too is scaled to fit your sheet size.
 
-[[images/layout-sheet-guide/header/frame.png]]
+[[images/layout-sheet-guide/header/10-frame.png]]
 
 #### Current support
 
