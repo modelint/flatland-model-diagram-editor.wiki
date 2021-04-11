@@ -8,7 +8,7 @@ Out of the box, Flatland recognizes and parses Executable UML model (.xmm) files
 
 Here’s how it works with Executable UML models which are currently supported:
 
-[[/images/layout-sheet-guide/intro/10-intro]]
+[[images/layout-sheet-guide/intro/10-intro]]
 
 In the figure above, a layout sheet named `AC Horizontal.mls` specifies how the model elements in the `Aircraft Example.xmm` model file will be arranged on a class diagram. The model file supplies the names of the classes and relationships which are transformed into corresponding nodes and connectors in the diagram. Here we see a roughly horizontal layout of the A, B, C, etc. class names defined in the .xmm file.
 
