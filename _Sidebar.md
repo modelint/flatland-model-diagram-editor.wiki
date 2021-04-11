@@ -6,7 +6,7 @@
 
 ### Header section
 
-** [Header keywords](https://github.com/modelint/flatland-model-diagram-editor/wiki/Header-keywords)
+* [Header keywords](https://github.com/modelint/flatland-model-diagram-editor/wiki/Header-keywords)
 * [diagram](https://github.com/modelint/flatland-model-diagram-editor/wiki/diagram)
 * [presentation](https://github.com/modelint/flatland-model-diagram-editor/wiki/presentation)
 * [frame and frame_presentation](https://github.com/modelint/flatland-model-diagram-editor/wiki/frame-and-frame_presentation)
