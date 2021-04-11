@@ -6,11 +6,11 @@ The layout refers only to those elements in the model file that can be represent
 
 Now before we start placing these elements, we need to specify some setup information for our diagram first. Here are the first few lines you must include at the top of your layout file. These lines can appear in any order:
 
-diagram class
-notation Starr
-presentation default
-sheet letter // That's A4 for the rest of the world!
-orientation landscape
+	diagram class
+	notation Starr
+	presentation default
+	sheet letter // That's A4 for the rest of the world!
+	orientation landscape
 
 You can’t sprinkle these keywords throughout your file, they all need to be up at the top before you get to the node and connector sections. We’ll refer to this collection of keywords as *the header*.
 
@@ -47,9 +47,9 @@ The node section begins with the unindented `nodes` keyword, followed by one ind
 
 To align both classes in our model example horizontally, we’ll put them in the same row:
 
-nodes
-    Aircraft 1,1  // row 1, Column 1
-    Pilot 1,3
+	nodes
+	    Aircraft 1,1  // row 1, Column 1
+	    Pilot 1,3
 
 We have positioned the `Aircraft` node at row 1, column 1. Flatland uses positive Cartesian coordinates so that cell 1,1 is the lower left corner. This makes it easy to build a model up working left to right and upward.
 
@@ -69,8 +69,8 @@ After the node section comes the connector section. It starts with the unindente
 
 We’ll place the `R1` connector in a centered, straight line between our two nodes.
 
-connectors
-    -R1 : +/1 r|Aircraft : +/2 l*|Pilot  // Binary connector
+	connectors
+	    -R1 : +/1 r|Aircraft : +/2 l*|Pilot  // Binary connector
 
 You can see that the layout instruction is split into three pieces delimited by a `:` symbol and surrounding whitespace. We’ll take these pieces one at a time moving left to right.
 
@@ -88,26 +88,26 @@ After the rightmost `:` symbol we see our second stem specification, `+/2 l*|Pil
 
 Here’s our complete specification:
 
-diagram class
-notation Starr
-presentation default
-sheet letter  // 8.5 x 11 inches
-orientation landscape
-nodes
-    Aircraft 1,1 // Row 1, Column 1
-    Pilot 1,3
-connectors
-    -R1 : +/1 r|Aircraft : +/2 l*|Pilot  // Binary connector
+	diagram class
+	notation Starr
+	presentation default
+	sheet letter  // 8.5 x 11 inches
+	orientation landscape
+	nodes
+	    Aircraft 1,1 // Row 1, Column 1
+	    Pilot 1,3
+	connectors
+	    -R1 : +/1 r|Aircraft : +/2 l*|Pilot  // Binary connector
 
 We type the following command in the terminal:
 
-% flatland -m aircraft1.xmm -l ac_horizontal -G
+	% flatland -m aircraft1.xmm -l ac_horizontal -G
 
 The -G option on the command line gives us a diagnostic grid which can be helpful when you are building up a new diagram.
 
 The lower left of the resultant pdf should look like this:
 
-(img)
+![](20%20intro.png)
 
 Model elements are drawn only in the diagram area which is a subset of the entire canvas which itself represents the area within the full sheet dimensions. Here the diagram origin is slightly offset from the canvas corner.  Later in this guide we’ll see how you can move the diagram origin away from the lower left edge of the canvas and size the diagram as desired using the padding keyword in the header section.
 
