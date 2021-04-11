@@ -195,6 +195,6 @@ Both stems of a reflexive connector attach to faces of the same node. In this ex
 
 As you can see, this requires two bend placement specifications at the end, each in the -2 rut of lane 2.
 
-![](135%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/135-connectors.png]]
 
 Notice that the connector name is placed at the third bend position. Third from the t stem which we can see attaches to the top face. So you know that you count the bend placements going clockwise, in this example. Especially in cases like this it is helpful to order the t and p stems to match the same order you find in the .xmm model file.
