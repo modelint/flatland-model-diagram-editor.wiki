@@ -9,7 +9,7 @@ A ternary connector is nothing more than a binary connector with a third node at
 	connectors
 	    -R1 : +/1 r|Aircraft : +/1 l*|Pilot, b|Flight
 
-![](140%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/140-connectors.png]]
 
 The ternary stem is specified just like any other stem. It never uses a floating anchor, however. Also the ternary stem cannot bend, so it always forms a straight line to meet the binary connector. Its placement specification is always preceded by a comma and a space right after the p stem.
 
