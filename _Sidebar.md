@@ -1,4 +1,4 @@
-# Home
+## Wiki
 
 * [Home](https://github.com/modelint/flatland-model-diagram-editor)
 
