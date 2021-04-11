@@ -22,7 +22,7 @@ Here’s an example where a ternary connector is formed as part of a bending bin
 	connectors
 	    -R1.3 : +/1 r|Aircraft : -/1 l|Pilot, b|Flight : L2 L2 L3R+1
 
-![](150%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/150-connectors.png]]
 
 When attaching a third node, make sure that the ternary stem will meet up with the binary connection. In this case we place the ternary node `Flight` above and attach to its bottom face, so it works. Just as with any stem, you can move along the face using anchor points. In this example we have centered the ternary stem on the bottom face and it connects nicely. Had we changed our 3rd bend specification rut from R+1 to R-2 you can see that the ternary stem would have been left hanging.
 
