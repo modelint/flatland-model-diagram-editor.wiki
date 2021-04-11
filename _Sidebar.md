@@ -15,6 +15,7 @@
 * [padding](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
 
 ### Nodes section
+*[binary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/binary-connector)
 
 * [nodes](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
 
