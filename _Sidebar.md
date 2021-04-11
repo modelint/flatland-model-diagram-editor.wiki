@@ -20,6 +20,7 @@
 
 ### Connectors section
 * [binary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/binary-connector)
+* [ternary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/ternary-connector)
 
 
 
