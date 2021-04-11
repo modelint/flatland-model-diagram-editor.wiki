@@ -13,3 +13,5 @@
 * [notation](https://github.com/modelint/flatland-model-diagram-editor/wiki/notation)
 * [sheet and orientation](https://github.com/modelint/flatland-model-diagram-editor/wiki/sheet-and-orientation)
 * [padding](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
+
+### Nodes section
