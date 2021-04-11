@@ -1,7 +1,6 @@
 ### Intro
 
-* [Home](https://github.com/modelint/flatland-model-diagram-editor)
-* [Intro](https://github.com/modelint/flatland-model-diagram-editor/wiki/Layout-Guide-Intro)
+* [Flatland layout sheet guide](https://github.com/modelint/flatland-model-diagram-editor)
 * [An example layout sheet](https://github.com/modelint/flatland-model-diagram-editor/wiki/An-example-layout-sheet)
 
 ### Header section
