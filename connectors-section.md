@@ -4,7 +4,7 @@ This section immediately follows the node section and is optional. Connectors ar
 
 A *connector* is an arrangement of one or more contiguous line segments that attach to one or more nodes. Flatland supports four kinds of connectors: unary, binary, ternary and tree (n-ary, hierarchical).
 
-[[images/layout-sheet-guide/connectors/10-connectors]]
+[[images/layout-sheet-guide/connectors/10-connectors.png]]
 
 Since the ternary connector is dependent on an existing binary connector, it is an optional component of the binary connector specification where a third node is included.
 
