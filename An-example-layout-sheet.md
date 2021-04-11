@@ -107,7 +107,7 @@ The -G option on the command line gives us a diagnostic grid which can be helpfu
 
 The lower left of the resultant pdf should look like this:
 
-[images/layout-sheet-guide/intro/20-intro.png]
+[[images/layout-sheet-guide/intro/20-intro.png]]
 
 Model elements are drawn only in the diagram area which is a subset of the entire canvas which itself represents the area within the full sheet dimensions. Here the diagram origin is slightly offset from the canvas corner.  Later in this guide we’ll see how you can move the diagram origin away from the lower left edge of the canvas and size the diagram as desired using the padding keyword in the header section.
 
