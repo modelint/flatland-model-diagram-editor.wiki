@@ -31,7 +31,7 @@ After the connector name and colon, we first specify the trunk stem. The leaf st
 
 The nodes should be placed with an empty row in between so there is enough room to draw the trunk stem and the connecting branch. 
 
-![](200%20%20connectors.png)
+[[images/layout-sheet-guide/connectors/200-connectors.png]]
 
 There are a few variations on the tree specification and this simple case is called an *interpolated branch*. This means that the branch is placed at the center point between the attached trunk node face and the closest attached leaf face.
 
