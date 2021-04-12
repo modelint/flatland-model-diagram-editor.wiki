@@ -1,5 +1,3 @@
-## presentation
-
 A `presentation` provides a predefined set of line, text, fill and other styles for each component of a notation and diagram type combination. If you want to use your own special fonts and such in your diagram, you select the appropriate presentation or define a new one.
 
 #### Syntax
