@@ -1,5 +1,3 @@
-## Relationships
-
 In Executable UML we have only two fundamental types of relationships among classes: binary associations and generalizations. Then there are a couple of variations among binary associations: associative and reflexive.
 
 ### Binary associations
