@@ -1,5 +1,3 @@
-## tree connector
-
 A tree connector connects one or more leaf nodes to some other trunk node forming a hierarchical pattern. The parts of the connector that attach to the leaves are called leaf stems while the trunk is connected via a trunk stem. A straight line segment that connects multiple nodes is called a *branch*.
 
 While it is nice to have all of the leaves in a nice neat row below or to the side of the trunk node, they don’t have to be. You can sprawl them out as much as you like, possibly requiring multiple connected branches. Remember, though, that Flatland doesn’t do diagonal lines, so you will get a bend or two as necessary if the leaf nodes don’t more or less line up.  A simple tree will have just one branch pulling together the trunk and all of the leaf stems.
