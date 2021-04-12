@@ -1,5 +1,3 @@
-## notation
-
 The `notation` keyword selects the notation for your diagram type.
 
 #### Syntax
