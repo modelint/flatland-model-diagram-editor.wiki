@@ -1,5 +1,3 @@
-## ternary connector
-
 A ternary connector is nothing more than a binary connector with a third node attached between the two other nodes. So we use the same specification, but with an optional ternary stem tacked on the end of the p stem like so:
 
 	nodes
