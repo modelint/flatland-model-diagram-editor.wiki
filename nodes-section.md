@@ -1,5 +1,3 @@
-## nodes section
-
 Immediately below the header is the nodes section. A *node* is the graphical representation of a model element that can be represented with some style of rectangle. Nodes are connected to one another via *connectors*.
 
 A state machine diagram, for example, will define a node for each state and a connector for each transition. Similarly, a class diagram defines a node for each class and a connector for each relationship. Each node has a name and a grid placement specification. The node name must match a corresponding model element name. So if you are drawing a class diagram, each node name will be a class name. If you are drawing a state machine diagram, each node name will be a state name. The placement specification indicates where you would like that node to be drawn using the Flatland grid.
