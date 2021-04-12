@@ -1,5 +1,3 @@
-## An example layout sheet
-
 Let’s see how all this works with a simple Executable UML class model example. In your `Aicraft.xmm` model file you have specified an `Aircraft` and a `Pilot` class with a single relationship named `R1` between the two of them. There may be a lot of other information in your model file, but you won’t need to refer to any of that in your layout file.
 
 The layout refers only to those elements in the model file that can be represented as either a node or a connector. A *node* is a rectangle containing text in one or more compartments. A *connector* is a set of named or unnamed line segments that draw a path from one node face to another.
