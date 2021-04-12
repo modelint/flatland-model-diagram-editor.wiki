@@ -1,5 +1,3 @@
-## sheet and orientation
-
 The `sheet` and `orientation` keywords define the surface upon which the diagram is drawn.
 
 #### Syntax
