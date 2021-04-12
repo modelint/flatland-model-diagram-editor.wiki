@@ -1,13 +1,17 @@
-### Executable model markup intro
+### Executable model specification
+
+#### Executable model markup intro
 * [What is a an executable model markup file?](https://github.com/modelint/flatland-model-diagram-editor/wiki/Executable-Model-Markup-Intro)
 * [A simple class model example](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-class-model-example)
 
-### Model layout sheet intro
+### Model diagram layout specification
+
+#### Model layout sheet intro
 
 * [What is a layout sheet?](https://github.com/modelint/flatland-model-diagram-editor/wiki/home)
 * [An example layout sheet](https://github.com/modelint/flatland-model-diagram-editor/wiki/An-example-layout-sheet)
 
-### Header section
+#### Header section
 
 * [Header keywords](https://github.com/modelint/flatland-model-diagram-editor/wiki/Header-keywords)
 * [diagram](https://github.com/modelint/flatland-model-diagram-editor/wiki/diagram)
@@ -17,7 +21,7 @@
 * [sheet and orientation](https://github.com/modelint/flatland-model-diagram-editor/wiki/sheet-and-orientation)
 * [padding](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
 
-### Nodes section
+#### Nodes section
 
 * [nodes](https://github.com/modelint/flatland-model-diagram-editor/wiki/padding)
 
