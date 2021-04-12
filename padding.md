@@ -1,5 +1,3 @@
-## padding
-
 The canvas represents the entire drawing surface, while the diagram is the rectangular portion where the model is drawn.
 
 [[images/layout-sheet-guide/header/20-padding.png]]
