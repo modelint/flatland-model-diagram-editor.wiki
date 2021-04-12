@@ -1,5 +1,3 @@
-## binary connector
-
 A binary connector attaches one node face to another with one or more contiguous line segments. A *node face* is the top, right, left or bottom edge of a node rectangle.
 
 [[images/layout-sheet-guide/connectors/20-connectors.png]]
