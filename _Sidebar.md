@@ -2,7 +2,7 @@
 
 #### Model layout sheet intro
 
-* [What is a layout sheet?](https://github.com/modelint/flatland-model-diagram-editor/wiki/home)
+* [What is a model layout sheet?](https://github.com/modelint/flatland-model-diagram-editor/wiki/home)
 * [An example layout sheet](https://github.com/modelint/flatland-model-diagram-editor/wiki/An-example-layout-sheet)
 
 #### Header section
