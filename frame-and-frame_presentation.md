@@ -1,5 +1,3 @@
-## frame and frame\_presentation
-
 If you would like metadata such as author, title, version and so forth displayed as a *frame* around your diagram, supply these two optional keywords. You must either include both of them or neither since they work as a pair.
 
 #### Syntax
