@@ -1,5 +1,3 @@
-## diagram
-
 The `diagram` keyword specifies the kind of diagram you want to draw.
 
 #### Syntax
