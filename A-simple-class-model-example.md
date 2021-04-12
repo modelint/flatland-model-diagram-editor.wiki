@@ -13,7 +13,7 @@ Let’s take a look at these in a simple example.
 
 Here is a ‘hello world’ example so we can see how all the pieces fit together. A possible diagram layout for this example could look like this:
 
-![](10-hello-world.png)
+[[images/model-markup-guide/10-hello-world.png]]
 
 We aren’t going to encode any layout, style or notational information in the model markup file. This layout is just to give you a visual reference from which we’ll extract the and script the semantic model content.
 
