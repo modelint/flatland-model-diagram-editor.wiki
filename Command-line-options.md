@@ -1,7 +1,7 @@
-## Basic command
+## Command syntax
 
 ```
-flatland -m <model> -l <layout_sheet> [ -d <diagram> ]
+flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N]] [-E] [-D] [-V] [-R] [-L]
 ```
 
 ### Example
