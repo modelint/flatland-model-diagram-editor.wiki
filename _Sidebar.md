@@ -1,6 +1,6 @@
 ### The command line
 
-* [Command line options](https://github.com/modelint/flatland-model-diagram-editor/wiki/Commands-and-options)
+* [Command line options](https://github.com/modelint/flatland-model-diagram-editor/wiki/Command-line-options)
 
 ### Model diagram layout specification
 
