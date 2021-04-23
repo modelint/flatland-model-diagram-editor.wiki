@@ -23,17 +23,38 @@ This is a .mls (Model Layout Sheet) file that specifies your selected notation, 
 
 This one is optional and will create or replace a local file named 'diagram.pdf' with your generated diagram if you leave it out. Otherwise, you can use this option to specify your own output diagram file name/path.
 
-## Diagnostic options
+### Assist the layout process and helpful for diagnosing a problem
 
 `-G`
 
 Extremely helpful when you are laying out a diagram. It paints a grid to aid you in specifying node and connector placements. I always start with this option on until I'm happy with the diagram and then remove it to provide the final output.
 
+`-N`
+
+If you've done something wrong in your connector specifications and you aren't getting a diagram generated, you can try drawing only the nodes (classes, for example) to see if they are all in the right place. Mis-placed Nodes can cause all kinds of connector problems.
+
+### Documentation and examples
+
+`-E`
+
+Creates a local directory filled with example model and layout patterns used to test Flatland. You can poke through these if you want to see lots of example models and layout sheets.
+
+`-D`
+
+Creates a local directory filled with all of the models used to design Flatland. Yes, Flatland was designed using Executable UML. In addition to all of the models and layout sheets in this directory, you will find a pdf that documents each class, attribute and relationship in the Flatland models. These may serve as useful examples in and of themselves.
+
+### Other
+
 `-V`
 
-Get the latest version of the tool
+Shows the current Flatland version.
 
--N If you've done something wrong in your connector specifications and you aren't getting a diagram generated, you can try drawing only the nodes (classes, for example) to see if they are all in the right place. Mis-placed Nodes can cause all kinds of connector problems.
--R Rebuilds the database that Flatland uses to store style sheets, notation, etc. Ideally, you should never need this option since you get a newly rebuilt database each time you upgrade your package. But if things get weird, there's no harm in giving it a try.
+`-R`
+
+Rebuilds the database that Flatland uses to store style sheets, notation, etc. Ideally, you should never need this option since you get a newly rebuilt database each time you upgrade your package. But if things get weird, there's never harm in rebuilding the database.
+
+`-L`
+
+Creates a log file in the local directory. Useful to the developer when diagnosing problems in the Flatland code. If you run into trouble, we may want to take a peak at your log.
 
 
