@@ -1,6 +1,8 @@
 ## Basic command
 
+```
 % flatland -m <model> -l <layout_sheet> [ -d <diagram> ]
+```
 
 
 <layout_sheet> is a Flatland model layout sheet with a .mls extension
