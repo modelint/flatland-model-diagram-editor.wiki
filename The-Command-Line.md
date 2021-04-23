@@ -4,7 +4,7 @@
 flatland -m <model> -l <layout_sheet> [ -d <diagram> ]
 ```
 
-Example:
+### Example
 ```
 % flatland -m aircraft.xmm -l aicraft_layout1.mls -d aircraft_class_diagram.pdf
 ```
