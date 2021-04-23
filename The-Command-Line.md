@@ -9,6 +9,8 @@ Example:
 % flatland -m aircraft.xmm -l aicraft_layout1.mls -d aircraft_class_diagram.pdf
 ```
 
+### Arguments
+
 `-m <model>`  Specifies the model
 
 At this point Flatland supports only the .xmm (Executable Markup Model) format defined in this wiki. So only Executable UML models are supported out of the box. That said, Flatland is designed to support a variety of modeling languages. You will need to do a small amount of python programming to supply a scripting language and arpeggio peg parser for your modeling language. You will also need to write a draw engine population class. It's actually not that complicated and you can use the Executable Model Markup components as a guiding example.
