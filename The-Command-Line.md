@@ -4,12 +4,17 @@
 % flatland -m <model> -l <layout_sheet> [ -d <diagram> ]
 ```
 
+`-m <model>`  Specifies the model
 
-<layout_sheet> is a Flatland model layout sheet with a .mls extension
-For now, <model> is an Executable Model Markup File with a .xmm extension (see wiki for this file's internal structure)
-If you don't supply the name of a pdf file, a 'diagram.pdf' file will be created in the local directory if a diagram is successfully generated.
+At this point Flatland supports only the .xmm (Executable Markup Model) format defined in this wiki. So only Executable UML models are supported out of the box. That said, Flatland is designed to support a variety of modeling languages. You will need to do a small amount of python programming to supply a scripting language and arpeggio peg parser for your modeling language. You will also need to write a draw engine population class. It's actually not that complicated and you can use the Executable Model Markup components as a guiding example.
 
-_I say 'for now' since Flatland is designed to support a variety of modeling languages. You will need to do a small amount of python programming to supply your own scripting language, parser and draw engine population class. It's actually not that complicated and you can use the Executable Model Markup components as an example._
+`-l <layout_sheet>` The model layout sheet
+
+This is a .mls (Model Layout Sheet) file that specifies your selected notation, sheet size and node and connector placement. This file format is not specific to any modeling language, so you can use it as is for all model files. Basically, it just knows how to place nodes and connectors in the Flatland grid.
+
+`[-d <diagram>]`
+
+This one is optional and will create or replace a local file named 'diagram.pdf' with your generated diagram if you leave it out. Otherwise, you can use this option to specify your own output diagram file name/path.
 
 ## Options
 
