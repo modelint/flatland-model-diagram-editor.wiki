@@ -124,7 +124,6 @@ Sometimes a node will envelope short lines of text and therefore be a bit narrow
 ```
 nodes
     Dog 2,4 75%
-
 ```
 In the above example, the node will be be wider by 75% of its original width.
 
