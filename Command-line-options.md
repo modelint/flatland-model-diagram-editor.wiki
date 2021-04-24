@@ -37,7 +37,7 @@ If you've done something wrong in your connector specifications and you aren't g
 
 `-E`
 
-Creates a local directory filled with example model and layout patterns used to test Flatland. You can poke through these if you want to see lots of example models and layout sheets.
+Creates a local directory filled with example model and layout patterns used to test Flatland. You can poke through these if you want to see lots of example models and layout sheets. Inside the examples directory you will find a copy of the test script used to test all of the examples. It won't run locally, but you can look inside this file to see which model and layout files pair together. For example, you can see that test t001 pairs the aircraft2.xmm model with the t001_straight_binary_horiz.mss layout. At this point there is no documentation available on the xmm scripting language or the mss layout language, but you should be able to figure them out by scanning the examples and comparing with generated pdf output. Have fun with that.
 
 `-D`
 
