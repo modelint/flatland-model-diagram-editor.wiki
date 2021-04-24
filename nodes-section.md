@@ -5,7 +5,7 @@ A state machine diagram, for example, will define a node for each state and a co
 #### Syntax
 
 	nodes
-	    <node_name>(/<lines>)? <row_span>,<col_span> [>right | >left]? [>top | >bottom ]?
+	    <node_name>(/<lines>)? [<expansion>] <row_span>,<col_span> [>right | >left]? [>top | >bottom ]?
 	    ...
 
 The node keyword appears on a un-indented line by itself. All subsequent node specifications must be indented by exactly four spaces. Five shalt thou not count, neither count thou three, excepting that thou then proceed to four. Six is right out. (Flatland is written in python, so there had to be a Monty Python quote in here somewhere).
@@ -116,5 +116,16 @@ nodes
 [[images/layout-sheet-guide/nodes/70-nodes.png]]
 
 The first subclass is wrapped on two lines while the other is wrapped on three.
+
+#### Expansion
+
+Sometimes a node will envelope short lines of text and therefore be a bit narrow. This can be a problem if you want to attach more than one connector to the top or bottom of the node. A class named 'Dog' with only one attribute 'ID' is a perfect example. To widen it up, you can provide an expansion percentage. This will increase the width of the node rectangle by adding that percentage.
+
+```
+nodes
+    Dog 2,4 75%
+
+```
+In the above example, the node will be be wider by 75% of its original width.
 
 And that’s all there is to node placement specifications!
