@@ -1,7 +1,7 @@
 ## Command syntax
 
 ```
-flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N]] [-E] [-D] [-V] [-R] [-L]
+flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N]] [-E] [-D] [-V] [-R] [-L] [-NC] [-COLORS]
 ```
 
 ### Example
@@ -37,17 +37,17 @@ If you've done something wrong in your connector specifications and you aren't g
 
 `-E`
 
-Creates a local directory filled with example model and layout patterns used to test Flatland. You can poke through these if you want to see lots of example models and layout sheets. Inside the examples directory you will find a copy of the test script used to test all of the examples. It won't run locally, but you can look inside this file to see which model and layout files pair together. For example, you can see that test t001 pairs the aircraft2.xmm model with the t001_straight_binary_horiz.mss layout. At this point there is no documentation available on the xmm scripting language or the mss layout language, but you should be able to figure them out by scanning the examples and comparing with generated pdf output. Have fun with that.
+Creates a local directory filled with example model and layout patterns used to test Flatland. You can poke through these if you want to see lots of example models and layout sheets. Inside the examples directory you will find a copy of the test script used to test all of the examples. It won't run locally, but you can look inside this file to see which model and layout files pair together. For example, you can see that test t001 pairs the aircraft2.xmm model with the t001_straight_binary_horiz.mss layout. At this point there is no documentation available on the xmm scripting language or the mss layout language, but you should be able to figure them out by scanning the examples and comparing with generated pdf output. Have fun with that. (No diagram will be output if you specify this option).
 
 `-D`
 
-Creates a local directory filled with all of the models used to design Flatland. Yes, Flatland was designed using Executable UML. In addition to all of the models and layout sheets in this directory, you will find a pdf that documents each class, attribute and relationship in the Flatland models. These may serve as useful examples in and of themselves.
+Creates a local directory filled with all of the models used to design Flatland. Yes, Flatland was designed using Executable UML. In addition to all of the models and layout sheets in this directory, you will find a pdf that documents each class, attribute and relationship in the Flatland models. These may serve as useful examples in and of themselves. No diagram will be output.
 
 ### Other
 
 `-V`
 
-Shows the current Flatland version.
+Shows the current Flatland version and quits. (No diagram will be generated)
 
 `-R`
 
@@ -57,4 +57,11 @@ Rebuilds the database that Flatland uses to store style sheets, notation, etc. I
 
 Creates a log file in the local directory. Useful to the developer when diagnosing problems in the Flatland code. If you run into trouble, we may want to take a peak at your log.
 
+'-NC'
+
+No colors: When you want to create a PDF with a white background for hardcopy, you can turn off any background colors in the diagram output.
+
+'-COLORS'
+
+Prints out a list of colors suitable for your canvas background. All of them are light enough that black typeface is legible on most display hardware. You can then use any of these names when specifying your background color. When this flag is specified the only other command line information taken into account is the -R option if present. No diagram will be output if you specify this option.
 
