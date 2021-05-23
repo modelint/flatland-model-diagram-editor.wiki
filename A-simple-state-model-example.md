@@ -12,7 +12,7 @@ Let’s take a look at these in a simple example.
 
 ## A simple state model example
 
-Here is a ‘hello world’ example so we can see how all the pieces fit together. A possible diagram layout for this example could look like this:
+Here we take the Duty Station state machine from the Air Traffic Control case study found in the book [Models to Code](https://modelstocode.com):
 
 [[images/model-markup-guide/10-hello-world.png]]
 
