@@ -33,6 +33,6 @@
 #### Executable model markup intro
 * [What is a an executable model markup file?](https://github.com/modelint/flatland-model-diagram-editor/wiki/Executable-Model-Markup-Intro)
 * [A simple class model example](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-class-model-example)
-* [A simple state model example](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-state-model-example)
 * [Relationship types overview](https://github.com/modelint/flatland-model-diagram-editor/wiki/Relationship-types-overview)
+* [A simple state model example](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-state-model-example)
 
