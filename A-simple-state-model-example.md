@@ -21,9 +21,8 @@ We aren’t going to encode any layout, style or notational information in the m
 ### Metadata
 Before we start scripting the model itself, we might want to supply some metadata about the modeled subsystem. For this example we’ll just put in a few data items:
 
-'''
-metadata
-    Title : Air Traffic Controller State Model
+        metadata
+            Title : Air Traffic Controller State Model
     Author : Leon Starr
     Document ID : mtc.atc.td.6
     Modification date : May 22, 2021
@@ -31,7 +30,6 @@ metadata
     Organization : Model Integration, LLC
     Copyright notice > MIT_medium
     Organization logo > mint_large
-'''
 
 We start off our file with a comment. They are optional and you can sprinkle those in anywhere. Just preface your comment with three slashes. Yeah, I know, why not two? The problem is that we will eventually include action language in our model file and comments beginning with two slashes will be embedded in that. And we can’t use the # sign because the action language makes use of that symbol. So three forward slashes it is.
 
