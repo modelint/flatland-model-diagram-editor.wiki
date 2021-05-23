@@ -6,9 +6,9 @@ This file will be parsed so that the content is available to Flatland for layout
 
 Once parsed, a python class combines the parsed model data with data parsed from a selected layout file (.mls) and drives the Flatland layout engine which, hopefully, produces diagram output in the form of a pdf (for now).
 
-For now, only Executable UML class models are supported. And only the diagram content at that, so class and relationship descriptions are not yet integrated into the model content.
+Two Executable UML file types are currently supported: one for the class model (.xmm) and the other for the state model (.xsm). A complete modeled domain will consist of a set or folder/package of files including at a minimum one .xmm and any number of .xsm files. For the moment we are focusing on providing diagrammable content for Flatland and not so much on specifying a complete Executable UML file. Consequently, the Executable UML model specification is a bit incomplete, but don't worry, we'll get it all covered soon. For example, the class, attribute, relationship descriptions, external entity and domain operations and data type definitions are not yet included since Flatland isn't drawing them yet.
 
-The executable model markup language does support a complete domain model with state diagrams, action language and everything, but we are only using it draw class diagrams for now. Consequently, this guide will limit the discussion to class diagrams only.
+For now then this guide will limit itself to the representation of class and state models only.
 
-In this guide we will see how a subsystem class model can be described in terms of Executable UML classes, attributes, methods and relationships. We will also specify metadata such as author, title, document version, etc.
+In this guide we will see how a subsystem class model can be described in terms of Executable UML classes, attributes, methods and relationships and how a lifecycle (class) or assigner (relationship) state machine described in terms of states, events and transitions. We will also specify metadata such as author, title, document version, etc.
 
