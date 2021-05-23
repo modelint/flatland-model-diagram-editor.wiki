@@ -75,71 +75,71 @@ Each event consists of a name and an optional set of parameter, data type pairs 
 
 From here on down to the remainder of the file are one or more state sections. Each state section defines a required state name, required activity and optional transitions. Here are the states for our example:
 
-state OFF DUTY
-activity
-    // Not controlling traffic
-transitions
-    Ready for duty > Verify adequate break
---
-state Verifying adequate break
-activity
-    the shift spec .= Shift Specification(1) // selects singleton
-    ( _now - self.Last shift ended < the shift spec.Min break ) ?
-        Log in( in.Station ) -> me : Cannot go on duty -> me
-transitions
-    Log in > Logging in
-    Cannot go on duty > OFF DUTY
---
-state Logging in
-activity
-    >> On Duty Controller
-    my station = Duty Station( Number: in.Station )
-    &R3 my station    // link station
-    Time logged in = _now.HMS
-    Logged in -> me
-    In use -> my station
-transitions
-    Logged in > ON DUTY
---
-state ON DUTY
-activity
-    // Controlling traffic
-transitions
-    Handoff > Handing off control zone
-    Ready for a break > Verifying full handoff
---
-state Handing off control zone
-activity
-    new controller .= On Duty Controller( ID: in.Controller )
-    hoff zone .= /R2/Control Zone( Name: in.Zone )
-    (hoff zone and new controller and new controller.ID != ID)? {}
-        new controller &R2 hoff zone
-        Handoff complete -> me
-    } : Handoff rejected -> me
-transitions
-    ///Handoff rejected > Failed handoff
-    Handoff complete > ON DUTY
---
-///state Failed handoff
-///activity
-///    UI.Cannot handoff( atc: ID, Zone: in.zone )
-///    Cannot handoff -> ON DUTY
-///--
-state Verifying full handoff
-activity
-    /R1/On Duty Controller/R2/Control Zone? {
-      Must handoff zones -> me
-      Warning( "Control Zones Active", ID ) => UI
-    } : Log out -> me
-transitions
-    Log out > Logging out
-    Must hand off zones > ON DUTY
---
-state Logging out
-activity
-    User leaving -> /R3/Duty Station
-    >> Off Duty Controller
-    Last shift ended = _now.HMS
-    Off duty -> me
-transitions
-    Off duty > OFF DUTY
+    state OFF DUTY
+    activity
+        // Not controlling traffic
+    transitions
+        Ready for duty > Verify adequate break
+    --
+    state Verifying adequate break
+    activity
+        the shift spec .= Shift Specification(1) // selects singleton
+        ( _now - self.Last shift ended < the shift spec.Min break ) ?
+            Log in( in.Station ) -> me : Cannot go on duty -> me
+    transitions
+        Log in > Logging in
+        Cannot go on duty > OFF DUTY
+    --
+    state Logging in
+    activity
+        >> On Duty Controller
+        my station = Duty Station( Number: in.Station )
+        &R3 my station    // link station
+        Time logged in = _now.HMS
+        Logged in -> me
+        In use -> my station
+    transitions
+        Logged in > ON DUTY
+    --
+    state ON DUTY
+    activity
+        // Controlling traffic
+    transitions
+        Handoff > Handing off control zone
+        Ready for a break > Verifying full handoff
+    --
+    state Handing off control zone
+    activity
+        new controller .= On Duty Controller( ID: in.Controller )
+        hoff zone .= /R2/Control Zone( Name: in.Zone )
+        (hoff zone and new controller and new controller.ID != ID)? {}
+            new controller &R2 hoff zone
+            Handoff complete -> me
+        } : Handoff rejected -> me
+    transitions
+        ///Handoff rejected > Failed handoff
+        Handoff complete > ON DUTY
+    --
+    ///state Failed handoff
+    ///activity
+    ///    UI.Cannot handoff( atc: ID, Zone: in.zone )
+    ///    Cannot handoff -> ON DUTY
+    ///--
+    state Verifying full handoff
+    activity
+        /R1/On Duty Controller/R2/Control Zone? {
+          Must handoff zones -> me
+          Warning( "Control Zones Active", ID ) => UI
+        } : Log out -> me
+    transitions
+        Log out > Logging out
+        Must hand off zones > ON DUTY
+    --
+    state Logging out
+    activity
+        User leaving -> /R3/Duty Station
+        >> Off Duty Controller
+        Last shift ended = _now.HMS
+        Off duty -> me
+    transitions
+        Off duty > OFF DUTY
