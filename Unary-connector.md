@@ -12,10 +12,7 @@ For the creation transition at the top of the example above, we see a single ste
 
 Now let's take a look at how you would specify a unary connector. We'll use the state machine example since, at present, we haven't defined unary connectors for use in any other diagram types. Yet.
 
-
-
-
-[[images/layout-sheet-guide/connectors/30-connectors.png]]
+[[images/layout-sheet-guide/connectors/03-unary-creation.png]]
 
 A stem can be named. In the case of a class model it might be a verb phrase like `is flying` or `is flown by`. The syntax for defining a binary connector is a bit more complex than anything else in the layout file, so we’re going to build it up starting with simple examples and end up with the full syntax at the end.
 
