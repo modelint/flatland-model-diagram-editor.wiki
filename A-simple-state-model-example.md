@@ -21,15 +21,15 @@ We aren’t going to encode any layout, style or notational information in the m
 ### Metadata
 Please refer to the Executable UML [class model](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-class-model-example) section to read about the metadata section and comments since we use the same grammar and structure in state model files. Here we'll just show the metadata section of our duty state state model:
         
-        metadata  /// Hello world example for a state model
-            Title : Air Traffic Controller State Model
-            Author : Leon Starr
-            Document ID : mtc.atc.td.6
-            Modification date : May 22, 2021
-            Version : 3.2.0
-            Organization : Model Integration, LLC
-            Copyright notice > MIT
-            Organization logo > mint_logo
+    metadata  /// Hello world example for a state model
+        Title : Air Traffic Controller State Model
+        Author : Leon Starr
+        Document ID : mtc.atc.td.6
+        Modification date : May 22, 2021
+        Version : 3.2.0
+        Organization : Model Integration, LLC
+        Copyright notice > MIT
+        Organization logo > mint_logo
 
 
 
