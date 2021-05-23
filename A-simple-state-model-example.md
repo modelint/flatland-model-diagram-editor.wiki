@@ -36,7 +36,7 @@ Please refer to the Executable UML [class model](https://github.com/modelint/fla
 ### Domain
 The domain keyword is required. It follows the optional metadata section, if you’ve provided one, otherwise it is at the top of the file.
 
-	domain Air Traffic Control
+    domain Air Traffic Control
 
 You need to supply a domain name such as `Air Traffic Control` in our case.
 
@@ -46,7 +46,7 @@ In Executable UML we have only two kinds of state machines: lifecycle and assign
 
 Therefore, each state machine must be associated with either a class or a relationship name. In our Duty Station example, we have a lifecycle state machine, so we designate the associated class:
 
-        class Air Traffic Controller
+    class Air Traffic Controller
 
 (Were it an assigner, we would use the relationship keyword with a relationship name such as R57)
 
@@ -67,8 +67,13 @@ Next we specify each event defined on the state machine. Here are the events for
         Log out
         Rejected handoff
         Cannot handoff
+    --
 
-This next section is required a it is where we will specify the name, activity, events and transitions for each state.
+Each event consists of a name and an optional set of parameter, data type pairs in parentheses. The event section must be terminated by a double hyphen `--` indented at the same leve as the `event` keyword.
+
+### States
+
+From here on down to the remainder of the file are one or more state sections. Each state section defines a required state name, required activity and optional transitions. Here are the states for our example:
 
 	class Aircraft, AC
 	attributes
