@@ -1,6 +1,6 @@
-A unary connector
+A unary connector attaches to one node face only leaving the opposite end of the connector hanging in free space without any attachment. We can use this type of connector to specify initial and final psuedo-states in state machine diagrams.
 
- attaches one node face to another with one or more contiguous line segments. A *node face* is the top, right, left or bottom edge of a node rectangle.
+Here is an example of each:
 
 [[images/layout-sheet-guide/connectors/20-connectors.png]]
 
