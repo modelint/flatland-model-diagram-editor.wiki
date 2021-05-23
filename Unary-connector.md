@@ -2,7 +2,7 @@ A unary connector attaches to one node face only leaving the opposite end of the
 
 Here is an example of each:
 
-[[images/layout-sheet-guide/connectors/20-connectors.png]]
+[[images/layout-sheet-guide/connectors/02-unary-connector.png]]
 
 Just like nodes, each connector has a name taken from the model file. In the case of an Executable UML class diagram, regardless of notation, the name is an R number such as `R1`, `R250` or possibly `OR6` (an ordinal relationship). You should see these in the relationships section of your .xmm (model) file.
 
