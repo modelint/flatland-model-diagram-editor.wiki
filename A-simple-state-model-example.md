@@ -73,7 +73,7 @@ Each event consists of a name and an optional set of parameter, data type pairs 
 
 ### States
 
-From here on down to the remainder of the file are one or more state sections. Each state section defines a required state name, required activity and optional transitions. Here are the states for our example:
+From here on down to the remainder of the file are one or more state sections. Each state section defines a required state name, required activity and optional transitions. Here is the specification for the `OFF DUTY` state:
 
     state OFF DUTY
     activity
@@ -81,6 +81,12 @@ From here on down to the remainder of the file are one or more state sections. E
     transitions
         Ready for duty > Verify adequate break
     --
+
+The first line specifies the state name.
+
+The activity keyword is followed by all actions within the state. The activity section is required, but need not enclose any actions or comments. Note that the comment in this example is marked by a double and not a triple slash. That is because the comment is meant to appear as text inside the state and is not a comment about the model file itself. The optional keyword terminates the activity and begins a list of transitions that exit the state and ignored events. If there were no transitions exiting the state or ignored events
+
+
     state Verifying adequate break
     activity
         the shift spec .= Shift Specification(1) // selects singleton
