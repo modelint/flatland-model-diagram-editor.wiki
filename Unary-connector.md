@@ -4,6 +4,17 @@ Here is an example of each:
 
 [[images/layout-sheet-guide/connectors/02-unary-connector.png]]
 
+Whereas a binary connector has two stems, each attached to a node face, a unary connector consists of a single stem. Regardless of connector type, a given notation may define a decoration on the vine, root or both ends of a stem.
+
+Executable UML state models, for example, use UML initial pseudo state transitions to indicate a creation transition and UML final pseudo state transitions to mark a deletion state.
+
+For the creation transition at the top of the example above, we see a single stem decorated at both ends. There is a solid arrow defined for the root and a solid circle defined at the vine end. These definitions are established by combining a notation (xUML) with a diagram type (state machine). In the deletion state example above, there is no decoration at the root end and a composite decoration at the vine end consisting of a solid arrow adjacent to a double circle. The point being that in each case there is only one node attachment along with some stem decoration. The circles are not nodes and there is no concept, in flatland, of an attachement that you need to specify in your layout file.
+
+Now let's take a look at how you would specify a unary connector. We'll use the state machine example since, at present, we haven't defined unary connectors for use in any other diagram types. Yet.
+
+
+In the case of binary connectors and Starr class diagram notation, for example, a creation transition is representedan arrow decoration is applied to the root end of each stem. In the example above, a solid circle decoration is defined for the xUML state machine notation on the vine end with a solid arrow decoration on the root end of an initial-psuedo state transition. In the deletion transition
+
 Just like nodes, each connector has a name taken from the model file. In the case of an Executable UML class diagram, regardless of notation, the name is an R number such as `R1`, `R250` or possibly `OR6` (an ordinal relationship). You should see these in the relationships section of your .xmm (model) file.
 
 A connector terminates with a stem for each face attachment. The stem is a short non-bending line segment that ‘stems’ from the node face. Each stem has a root end (on the node face) and a vine end some distance away from the node face in the same line segment. The length of a stem is usually just far enough away from the root to overlap any decoration (arrows, circle, etc). In other words, stems are short and you only care about the root end in your layout file. Namely, you care about the node face where it attaches. Since a stem cannot bend, you need to leave enough room in your layout so that a stem does not overlap another node or connector.
