@@ -19,9 +19,10 @@ Here we take the Duty Station state machine from the Air Traffic Control case st
 We aren’t going to encode any layout, style or notational information in the model markup file. This layout is just to give you a visual reference from which we’ll extract the and script the semantic model content.
 
 ### Metadata
-Before we start scripting the model itself, we might want to supply some metadata about the modeled subsystem. For this example we’ll just put in a few data items:
+Please refer to the Executable UML [class model]() section to read about metadata and comments since we use the same grammar and structure in state model files.
 
-        metadata
+        
+        metadata  /// Hello world example for a state model
             Title : Air Traffic Controller State Model
             Author : Leon Starr
             Document ID : mtc.atc.td.6
