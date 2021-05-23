@@ -19,8 +19,7 @@ Here we take the Duty Station state machine from the Air Traffic Control case st
 We aren’t going to encode any layout, style or notational information in the model markup file. This layout is just to give you a visual reference from which we’ll extract the and script the semantic model content.
 
 ### Metadata
-Please refer to the Executable UML [class model](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-class-model-example) section to read about metadata and comments since we use the same grammar and structure in state model files.
-
+Please refer to the Executable UML [class model](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-class-model-example) section to read about the metadata section and comments since we use the same grammar and structure in state model files. Here we'll just show the metadata section of our duty state state model:
         
         metadata  /// Hello world example for a state model
             Title : Air Traffic Controller State Model
@@ -29,30 +28,29 @@ Please refer to the Executable UML [class model](https://github.com/modelint/fla
             Modification date : May 22, 2021
             Version : 3.2.0
             Organization : Model Integration, LLC
-            Copyright notice > MIT_medium
-            Organization logo > mint_large
+            Copyright notice > MIT
+            Organization logo > mint_logo
 
-We start off our file with a comment. They are optional and you can sprinkle those in anywhere. Just preface your comment with three slashes. Yeah, I know, why not two? The problem is that we will eventually include action language in our model file and comments beginning with two slashes will be embedded in that. And we can’t use the # sign because the action language makes use of that symbol. So three forward slashes it is.
 
-The metadata section begins with the unindented metadata keyword. After that we just have a list with the pattern:
 
-	<field_name> : <text>
+### Domain
+The domain keyword is required. It follows the optional metadata section, if you’ve provided one, otherwise it is at the top of the file.
 
-Where the field name is alphanumeric and may have spaces in it, so `Creation date : 04/11/2021` would be perfectly legit.
+	domain Air Traffic Control
 
-You need to indent four spaces (exactly four) for each metadata field specification.
+You need to supply a domain name such as `Air Traffic Control` in our case.
 
-You may invent any field name you like. You aren’t restricted to any subset. But when you go to build your layout sheet, you will need to specify a frame that has a field with the same name if you want to see the data displayed in a generated diagram. See the model layout sheet documentation for more about that.
+### Type of state machine: class or relationship
 
-### Subsystem
-The subsystem keyword is required. It follows the optional metadata section, if you’ve provided one, otherwise it is at the top of the file.
+In Executable UML we have only two kinds of state machines: lifecycle and assigner. A lifecycle state machine represents the lifecycle of a class. Every instance of a class follows the behavioral pattern defined by that class's lifecycle state machine. An assigner state machine is associated with a binary association and manages competition on that association.
 
-	subsystem Test
+Therefore, each state machine must be associated with either a class or a relationship name. In our Duty Station example, we have a lifecycle state machine, so we designate the associated class:
 
-This is a one-liner with the unindented `subsystem` keyword followed by a single space and then the name of your subsystem. The subsystem name must start with an alpha character and may have spaces in it. So `Aircraft Test 1` would work as a subsystem name.
+        class Air Traffic Controller
 
-### Classes
-This next section is also required and it is where we will specify the data for each class.
+(Were it an assigner, we would use the relationship keyword with a relationship name such as R57)
+
+This next section is required a it is where we will specify the name, activity, events and transitions for each state.
 
 	class Aircraft, AC
 	attributes
