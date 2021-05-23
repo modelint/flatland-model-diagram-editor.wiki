@@ -6,6 +6,8 @@ The file structure is as follows:
 * domain – The associated class or relationship is part of this subject matter domain
 * state models - Each state model is either a lifecycle or an assigner, complete with events, states and transitions
 
+**Executable UML note: For Flatland's purposes there is no need to specify the subsystem at this point. Other tools that process the models may need this information and can obtain it by folding one or more state models together with their corresponding class model at some point. For such tools, the domain establishes which model files belong together (in the same domain).**
+
 Let’s take a look at these in a simple example.
 
 ## A simple state model example
