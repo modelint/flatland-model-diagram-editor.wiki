@@ -50,6 +50,24 @@ Therefore, each state machine must be associated with either a class or a relati
 
 (Were it an assigner, we would use the relationship keyword with a relationship name such as R57)
 
+### Event specifications
+
+Next we specify each event defined on the state machine. Here are the events for our example:
+
+    events
+        Cannot go on duty
+        Off duty
+        Ready for duty( Station: Station ID )
+        Log in( Station: Station Number )
+        Logged in
+        Handoff( Zone: Czone Name, Controller: Employee ID )
+        Handoff complete
+        Ready for a break
+        Must hand off zones
+        Log out
+        Rejected handoff
+        Cannot handoff
+
 This next section is required a it is where we will specify the name, activity, events and transitions for each state.
 
 	class Aircraft, AC
