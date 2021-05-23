@@ -84,7 +84,13 @@ From here on down to the remainder of the file are one or more state sections. E
 
 The first line specifies the state name.
 
-The activity keyword is followed by all actions within the state. The activity section is required, but need not enclose any actions or comments. Note that the comment in this example is marked by a double and not a triple slash. That is because the comment is meant to appear as text inside the state and is not a comment about the model file itself. The optional keyword terminates the activity and begins a list of transitions that exit the state and ignored events. If there were no transitions exiting the state or ignored events
+The activity keyword is followed by all actions within the state. The activity section is required, but need not enclose any actions or comments. Note that the comment in this example is marked by a double and not a triple slash. That is because the comment is meant to appear as text inside the state and is not a comment about the model file itself.
+
+The optional transitions keyword terminates the activity. If absent, the activity is terminated by the end of file or any unindented keyword such as state, so you don't terminate an activity with the `--` symbol used elsewhere.
+
+In Executable UML there are three possible responses to each event in a given state: transition, ignore and can't happen. In the example above, a single transition is defined for an occurrence of the `Ready for duty` event leading to the `Verify adequate break` state. The `>` symbol designates a transition response. If we want to ignore an event, we just name the event and omit the `>` part. And any event defined in the event section, but not mentioned is considered to be a can't happen response.
+
+Here are the remaining states defined for our example. Not that one of them has been temporarily commented out. You can comment out portions of a model file while developing the model or testing diagram output.
 
 
     state Verifying adequate break
