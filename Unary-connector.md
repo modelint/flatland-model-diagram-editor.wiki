@@ -16,15 +16,13 @@ Now let's take a look at how you would specify a unary connector. We'll use the 
 
 A stem can be named. In the case of a class model it might be a verb phrase like `is flying` or `is flown by`. The syntax for defining a binary connector is a bit more complex than anything else in the layout file, so we’re going to build it up starting with simple examples and end up with the full syntax at the end.
 
-### Syntax: Straight binary
+### Syntax:
 
-	<indent><side><connector_name> : <t_stem> : <p_stem>
+	<indent>[<side><connector_name> : ]<u_stem>
 
-Connector specifications are indented below the `connectors` keyword. The `<side>` element is this:
+If a connector name is supplied, it consists of a [ + | - ] side followed by the name. On an xUML state machine, this name will be a creation event. If no creation event is designated, the unary connector will merely represent an initial (non-creation) state. See the [binary connector]() description for more details on the side and connector name syntax.
 
-	[ + | - ]
 
-The plus or minus before the connector name tells us where to place it. For a vertical connector, it will be on the left or right side of the connector and for a horizontal connector, it will be above or below it.  Plus is above or to the right since coordinate values increase in those directions.  The `<connector_name>` is a name found in the model file like `R1`, assuming that we are drawing a class diagram.
 
 [[images/layout-sheet-guide/connectors/40-connectors.png]]
 
