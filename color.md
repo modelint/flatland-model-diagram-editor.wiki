@@ -8,20 +8,4 @@ That said, background colors are problematic when you go to print hardcopy (anyo
 #### Syntax
     color <color_name>
 
-where `<diagram_type>` is a name that may contain spaces. Supported types are `class`, `state machine`, `collaboration` and `domain`.
-
-NOTE: So far, only `class` has been tested so please refrain from using the other types until each has been tested. We’ll keep you posted here and in the git hub readme file.
-
-#### Example
-
-	diagram state machine // We're drawing a state machine diagram!
-
-#### Function
-
-Specifies the type of diagram you are drawing. It should be consistent with the model file. So if the model file specifies a class diagram, the diagram type must be `class`.
-
-#### Current support
-Flatland currently supports the `class` diagram type only.
-
-#### Developer extensions
-Flatland was designed so that it can be extended to support a wide variety of node-connector diagram types if you supply your own model language/parser and a single python class to invoke the appropriate diagram node/connector creators.
+where `<color_name>` is a flatland defined color. Leon Starr has carefully handpicked and named all the colors you need and you can get a list of them via the command line. You don't like Leon's selection?!! Unfortunately you will have to make do until the YAML configuration interface is available at which point you will be able to create your own palettes. (Or if you are feeling adventurous, edit the color_instances.py module in the flatland/database/population directory wherever you have the app installed. Don't worry, YAML goodies are coming.
