@@ -59,7 +59,7 @@ Creates a log file in the local directory. Useful to the developer when diagnosi
 
 '-NC'
 
-No colors: When you want to create a PDF with a white background for hardcopy, you can turn off any background colors in the diagram output.
+No colors: When you want to create a PDF with a white background for hardcopy, you can turn off any background colors in the diagram output. See also [color]() keyword in the header section.
 
 '-COLORS'
 
