@@ -1,13 +1,12 @@
 The `color` keyword is optional and specifies a background color for your diagram. In addition to making your diagrams look extra awesome, there are some practical benefits to coloring your background.
 
-1. You don't get bombarded with all those bright white pixels when your diagram is displayed on a large vidid monitor.
-2. When you are working with several models, a color coding system can help you quickly identify which diagram you want.
+1. You don't get bombarded with all those bright white pixels when your diagram is vividly displayed on an expansive monitor.
+2. When you are working with several models, a color coding system can help you quickly identify a particular diagram.
 
-That said, background colors are problematic when you go to print hardcopy (anyone still doing that these days?) No worries. There's a flatland command line option that will turn color off when you
+That said, background colors are problematic when you go to print hardcopy (anyone still doing that these days?) No worries old-timers. There's a flatland [command line]() option that will turn the background color off so that you don't need to order another expensive toner cartridge after your A1 size printout completes in about three days.
 
 #### Syntax
-
-	diagram <diagram_type>
+    color <color_name>
 
 where `<diagram_type>` is a name that may contain spaces. Supported types are `class`, `state machine`, `collaboration` and `domain`.
 
