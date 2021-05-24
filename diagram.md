@@ -6,7 +6,7 @@ The `diagram` keyword specifies the kind of diagram you want to draw.
 
 where `<diagram_type>` is a name that may contain spaces. Supported types are `class`, `state machine`, `collaboration` and `domain`.
 
-NOTE: So far, only `class` has been tested so please refrain from using the other types until each has been tested. We’ll keep you posted here and in the git hub readme file.
+NOTE: So far, only `class` and `state` has been tested so please refrain from using the other types until each has been tested. We’ll keep you posted here and in the git hub readme file.
 
 #### Example
 
@@ -17,7 +17,7 @@ NOTE: So far, only `class` has been tested so please refrain from using the othe
 Specifies the type of diagram you are drawing. It should be consistent with the model file. So if the model file specifies a class diagram, the diagram type must be `class`.
 
 #### Current support
-Flatland currently supports the `class` diagram type only.
+Flatland currently supports the `class` and `state` diagram types only.
 
 #### Developer extensions
 Flatland was designed so that it can be extended to support a wide variety of node-connector diagram types if you supply your own model language/parser and a single python class to invoke the appropriate diagram node/connector creators.
