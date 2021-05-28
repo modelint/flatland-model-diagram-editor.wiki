@@ -132,7 +132,7 @@ Normally all compartment heights in a node are wrapped to fit text and a small m
 
 Here is an example where the name compartment of a state is normal height, but the activity compartment is stretched 6x normal leaving lots of blank space between the last line of activity text and the bottom of the expanded compartment.
 
-    Pre cross fail [C2]600% 17-21,8  // The activity compartment is 6x as tall, leaving lots more room for connections!
+    Pre cross fail [C2]600% 17-21,8  // The activity compartment is 6x as tall!
 
 #### Tag
 
