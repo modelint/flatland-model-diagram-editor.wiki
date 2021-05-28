@@ -128,13 +128,25 @@ In the above example, the node will be be wider by 75% of its original width.
 
 #### Compartment height expansion
 
+Syntax:
+
+   '[C' number ']' percent '%'
+
 Normally all compartment heights in a node are wrapped to fit text and a small margin above and below. If you want a taller node you need to apply an expansion factor to one or more compartments. Compartments are numbered top to bottom starting with 1. So the name compartment of a class or state will be 1. The activity compartment of a UML state will be 2, the attributes compartment of a UML class is 2 and the methods compartment of a UML class will be 3.
 
 Here is an example where the name compartment of a state is normal height, but the activity compartment is stretched 6x normal leaving lots of blank space between the last line of activity text and the bottom of the expanded compartment.
 
     Pre cross fail [C2]600% 17-21,8  // The activity compartment is 6x as tall!
 
+If you wanted to expand the name compartment by 50% also, and while you're at it, make the whole node 25% wider, you could add another compartment height expansion as well as a node width expansion like this:
+
+    Pre cross fail 25% [C1]50% [C2]600% 17-21,8  // More width and both compartments taller
+
 #### Tag
+
+Syntax:
+
+    space '<' tag_name '>'
 
 You may want a node to be colored according to some usage. For example, a state on a state machine diagram might appear in the 'bubble gum' (pink-ish red) color to indicate that it is an error state or 'sky' (sky blue) to represent a recovery state. On a class diagram you might decide to highlight all specification classes with some color.
 
