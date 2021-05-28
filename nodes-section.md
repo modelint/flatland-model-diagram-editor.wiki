@@ -5,7 +5,7 @@ A state machine diagram, for example, will define a node for each state and a co
 #### Syntax
 
 	nodes
-	    <node_name>(/<lines>)? [<expansion>] <row_span>,<col_span> [>right | >left]? [>top | >bottom ]?
+	    <node_name>(/<lines>)? [<expansion>] <row_span>,<col_span> [>right | >left]? [>top | >bottom ]? <tag>
 	    ...
 
 The node keyword appears on a un-indented line by itself. All subsequent node specifications must be indented by exactly four spaces. Five shalt thou not count, neither count thou three, excepting that thou then proceed to four. Six is right out. (Flatland is written in python, so there had to be a Monty Python quote in here somewhere).
@@ -126,5 +126,11 @@ nodes
     Dog 2,4 75%
 ```
 In the above example, the node will be be wider by 75% of its original width.
+
+#### Tag
+
+You may want a node to be colored according to some usage. For example, a state on a state machine diagram might appear in the 'bubble gum' (pink-ish red) color to indicate that it is an error state or 'sky' (sky blue) to represent a recovery state. On a class diagram you might decide to highlight all specification classes with some color.
+
+To do this, you add a tag to your node indicating your particular usage. This usage will then be mapped by Flatland to an associated color. (You do not specify a color in your tag, just a usage).  Currently defiend usages are just for state machines and they are <ideal> (everything going well state), <recovery> (not so well, but still marching on) and <error>.  More tags to come and soon they will be user definable.
 
 And that’s all there is to node placement specifications!
