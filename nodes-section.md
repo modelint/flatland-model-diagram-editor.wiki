@@ -5,7 +5,7 @@ A state machine diagram, for example, will define a node for each state and a co
 #### Syntax
 
 	nodes
-	    <node_name>(/<lines>)? [<expansion>] <row_span>,<col_span> [>right | >left]? [>top | >bottom ]? <tag>
+	    <node_name>(/<lines>)? [<width_expansion>] [<compartment_height_expansion>]... <row_span>,<col_span> [>right | >left]? [>top | >bottom ]? <tag>
 	    ...
 
 The node keyword appears on a un-indented line by itself. All subsequent node specifications must be indented by exactly four spaces. Five shalt thou not count, neither count thou three, excepting that thou then proceed to four. Six is right out. (Flatland is written in python, so there had to be a Monty Python quote in here somewhere).
@@ -117,7 +117,7 @@ nodes
 
 The first subclass is wrapped on two lines while the other is wrapped on three.
 
-#### Expansion
+#### Width expansion
 
 Sometimes a node will envelope short lines of text and therefore be a bit narrow. This can be a problem if you want to attach more than one connector to the top or bottom of the node. A class named 'Dog' with only one attribute 'ID' is a perfect example. To widen it up, you can provide an expansion percentage. This will increase the width of the node rectangle by adding that percentage.
 
@@ -125,6 +125,14 @@ Sometimes a node will envelope short lines of text and therefore be a bit narrow
         Dog 2,4 75%
 
 In the above example, the node will be be wider by 75% of its original width.
+
+#### Compartment height expansion
+
+Normally all compartment heights in a node are wrapped to fit text and a small margin above and below. If you want a taller node you need to apply an expansion factor to one or more compartments. Compartments are numbered top to bottom starting with 1. So the name compartment of a class or state will be 1. The activity compartment of a UML state will be 2, the attributes compartment of a UML class is 2 and the methods compartment of a UML class will be 3.
+
+Here is an example where the name compartment of a state is normal height, but the activity compartment is stretched 6x normal leaving lots of blank space between the last line of activity text and the bottom of the expanded compartment.
+
+    Pre cross fail [C2]600% 17-21,8  // The activity compartment is 6x as tall, leaving lots more room for connections!
 
 #### Tag
 
