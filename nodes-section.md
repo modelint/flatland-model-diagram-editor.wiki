@@ -130,7 +130,7 @@ In the above example, the node will be be wider by 75% of its original width.
 
 You may want a node to be colored according to some usage. For example, a state on a state machine diagram might appear in the 'bubble gum' (pink-ish red) color to indicate that it is an error state or 'sky' (sky blue) to represent a recovery state. On a class diagram you might decide to highlight all specification classes with some color.
 
-To do this, you add a tag to your node indicating your particular usage. This usage will then be mapped by Flatland to an associated color. (You do not specify a color in your tag, just a usage).  Currently defiend usages are just for state machines and they are <ideal> (everything going well state), <recovery> (not so well, but still marching on) and <error>.  More tags to come and soon they will be user definable.
+To do this, you add a tag to your node indicating your particular usage. This usage will then be mapped by Flatland to an associated color. (You do not specify a color in your tag, just a usage).  Currently defiend usages are just for state machines and they are \<ideal\> (everything going well state), \<recovery\> (not so well, but still marching on) and \<error\>.  More tags to come and soon they will be user definable.
 
     nodes
         Target lane unavailable 19,6 <error>
