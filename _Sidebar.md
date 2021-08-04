@@ -30,6 +30,9 @@
 * [ternary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/ternary-connector)
 * [tree connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/tree-connector)
 
+#### User customization
+* [.flatland directory](https://github.com/modelint/flatland-model-diagram-editor/wiki/User-settings-in-the-.flatland-directory)
+
 ### Executable model specification
 
 #### Executable model markup intro
