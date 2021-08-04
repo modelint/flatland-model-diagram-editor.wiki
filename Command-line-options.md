@@ -1,7 +1,7 @@
 ## Command syntax
 
 ```
-flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N]] [-E] [-D] [-V] [-R] [-L] [-NC] [-COLORS]
+flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-CF] [-G] [-N]] [-E] [-D] [-V] [-R] [-L] [-NC] [-COLORS]
 ```
 
 ### Example
@@ -11,9 +11,9 @@ flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N]] [-E] [-D] [-V
 
 ### Arguments
 
-`-m <model>`  Specifies the model
+`-m <model>`  Specifies the model (.xmm or .xsm file)
 
-At this point Flatland supports only the .xmm (Executable Markup Model) format defined in this wiki. So only Executable UML models are supported out of the box. That said, Flatland is designed to support a variety of modeling languages. You will need to do a small amount of python programming to supply a scripting language and arpeggio peg parser for your modeling language. You will also need to write a draw engine population class. It's actually not that complicated and you can use the Executable Model Markup components as a guiding example.
+At this point Flatland supports the .xmm (Executable Markup Model) format for class diagrams as well as the .xsm (Executable State Model) for state machine diagram formats defined in this wiki. So only Executable UML models are supported out of the box. That said, Flatland is designed to support a variety of modeling languages. You will need to do a small amount of python programming to supply a scripting language and arpeggio peg parser for your modeling language. You will also need to write a draw engine population class. It's actually not that complicated and you can use the Executable Model Markup components as a guiding example.
 
 `-l <layout_sheet>` The model layout sheet
 
@@ -32,6 +32,12 @@ Extremely helpful when you are laying out a diagram. It paints a grid to aid you
 `-N`
 
 If you've done something wrong in your connector specifications and you aren't getting a diagram generated, you can try drawing only the nodes (classes, for example) to see if they are all in the right place. Mis-placed Nodes can cause all kinds of connector problems.
+
+### User configuration startup
+
+'-CF'
+
+The configuration option will create a config directory if one does not already exist in your $HOME/.flatland directory. It will create the .flatland directory too if it is not found. Inside this config directory will be a .yaml file for each supported configuration file. At present there is only one: color.yaml  But in the near future there will be more. The initial <feature>.yaml files will provide commented instructions explaining how to configure various flatland features. The color.yaml file, for example, lets the user specify their own RGB colors for use as canvas backgrounds and other purposes. Once specified and loaded into the database via the -R option, the user can reference these colors from their .msl layout files. If a config directory already exists, it will not be overwritten. To refresh it, you need to rename the directory or move it somewhere or delete it first. We don't want to accidentally overwrite any carefully crafted user settings.
 
 ### Documentation and examples
 
