@@ -15,7 +15,7 @@ flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N] [-CF] [-E] [-D
 
 At this point Flatland supports the .xmm (Executable Markup Model) format for class diagrams as well as the .xsm (Executable State Model) for state machine diagram formats defined in this wiki. So only Executable UML models are supported out of the box. That said, Flatland is designed to support a variety of modeling languages. You will need to do a small amount of python programming to supply a scripting language and arpeggio peg parser for your modeling language. You will also need to write a draw engine population class. It's actually not that complicated and you can use the Executable Model Markup components as a guiding example.
 
-`-l <layout_sheet>` The model layout sheet
+`-l <layout_sheet>` Specifies the model layout sheet (.mls file)
 
 This is a .mls (Model Layout Sheet) file that specifies your selected notation, sheet size and node and connector placement. This file format is not specific to any modeling language, so you can use it as is for all model files. Basically, it just knows how to place nodes and connectors in the Flatland grid.
 
