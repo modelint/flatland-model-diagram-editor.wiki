@@ -1,7 +1,7 @@
 ## Command syntax
 
 ```
-flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-CF] [-G] [-N]] [-E] [-D] [-V] [-R] [-L] [-NC] [-COLORS]
+flatland [-m <model> -l <layout_sheet> [ -d <diagram> ] [-G] [-N] [-CF] [-E] [-D] [-V] [-R] [-L] [-NC] [-COLORS]
 ```
 
 ### Example
