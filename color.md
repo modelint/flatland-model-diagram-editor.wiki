@@ -8,4 +8,4 @@ That said, background colors are problematic when you go to print hardcopy (anyo
 #### Syntax
     color <color_name>
 
-where `<color_name>` is a flatland defined color. Leon Starr has carefully handpicked and named all the colors you need and you can get a list of them via the command line. You don't like Leon's selection?!! Unfortunately you will have to make do until the YAML configuration interface is available at which point you will be able to create your own palettes. (Or if you are feeling adventurous, fork the repository and edit the color_instances.py module in the flatland/database/population directory. Don't worry, YAML goodies are coming!
+where `<color_name>` is a flatland defined color. You can use system defined colors, which can be viewed if you specify the -COLORS command line option. You can define your own colors by editing your color.yaml file in your $HOME/.flatland/config directory.
