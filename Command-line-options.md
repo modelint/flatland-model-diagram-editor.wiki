@@ -77,5 +77,5 @@ No colors: When you want to create a PDF with a white background for hardcopy, y
 
 '-COLORS'
 
-Prints out a list of colors suitable for your canvas background. All of them are light enough that black typeface is legible on most display hardware. You can then use any of these names when specifying your background color. When this flag is specified the only other command line information taken into account is the -R option if present. No diagram will be output if you specify this option. You can define your own colors by editing the color.yaml file in your $HOME/.flatland/config directory.
+Prints out a list of colors suitable for your canvas background. All of them are light enough that black typeface is legible on most display hardware. You can then use any of these names when specifying your background color. When this flag is specified the only other command line information taken into account is the -R option if present. No diagram will be output if you specify this option. You can define your own colors by editing the [color.yaml file](https://github.com/modelint/flatland-model-diagram-editor/wiki/User-settings-in-the-.flatland-directory)
 
