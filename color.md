@@ -8,4 +8,4 @@ That said, background colors are problematic when you go to print hardcopy (anyo
 #### Syntax
     color <color_name>
 
-where `<color_name>` is a flatland defined color. You can use system defined colors, which can be viewed if you specify the -COLORS command line option. You can define your own colors by editing your color.yaml file in your $HOME/.flatland/config directory.
+where `<color_name>` is a flatland defined color. You can use system defined colors, which can be viewed if you specify the -COLORS command line option. You can define your own colors by editing your [color.yaml file](https://github.com/modelint/flatland-model-diagram-editor/wiki/User-settings-in-the-.flatland-directory)
