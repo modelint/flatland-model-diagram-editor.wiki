@@ -122,7 +122,7 @@ The first subclass is wrapped on two lines while the other is wrapped on three.
 Sometimes a node will envelope short lines of text and therefore be a bit narrow. This can be a problem if you want to attach more than one connector to the top or bottom of the node. A class named 'Dog' with only one attribute 'ID' is a perfect example. To widen it up, you can provide an expansion percentage. This will increase the width of the node rectangle by adding that percentage.
 
     nodes
-        Dog 2,4 75%
+        Dog 75% 2,4
 
 In the above example, the node will be be wider by 75% of its original width.
 
