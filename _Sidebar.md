@@ -41,3 +41,7 @@
 * [Relationship types overview](https://github.com/modelint/flatland-model-diagram-editor/wiki/Relationship-types-overview)
 * [A simple state model example](https://github.com/modelint/flatland-model-diagram-editor/wiki/A-simple-state-model-example)
 
+---
+
+## Code documentation
+
