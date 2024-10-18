@@ -10,3 +10,8 @@ When a Title Block Pattern is scaled and then positioned within a Frame it becom
 The location of the lower left corner of the  Box in Canvas coordinates.
 
 **Type:** Position
+
+#### Box size
+<TBD>
+
+**Type:** Rect Size
