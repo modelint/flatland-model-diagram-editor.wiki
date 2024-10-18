@@ -12,6 +12,6 @@ The location of the lower left corner of the  Box in Canvas coordinates.
 **Type:** Position
 
 #### Box size
-TBD
+The height and width of the Box
 
 **Type:** Rect Size
