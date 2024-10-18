@@ -4,7 +4,7 @@ This subsystem considers the placement of graphics, title blocks and text fields
 
 Subsystem range: 300-325
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/domain-subsystem/domain-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/flatland-model-diagram-editor/blob/master/flatland/documentation/models/pdfs/sheet_subsystem_class_diagram.pdf)
 
 ##### Class descriptions
 
