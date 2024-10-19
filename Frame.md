@@ -4,3 +4,17 @@ A Frame makes it possible to ‘frame’ a diagram with important metadata such 
 
 
 A Frame represents a pattern of Fields and/or a Title Block Pattern on the surface area defined by a Sheet. The lower left corner placements of each Frame element (Field or Scaled Title Block) are customized to fit the dimensions of a given Sheet and orientation.
+
+
+### Identifiers
+1. Name + Sheet + Orientation
+
+Since a Frame is custom fit to a Sheet and its orientation we will refer to a Frame using the Sheet Name, `D Landscape-Model Integration Open Source`, for example.
+
+### Attributes
+
+No non-referential attributes.
+
+#### Name
+
+**Type:** X, based on String
