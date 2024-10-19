@@ -1,0 +1,11 @@
+This is typically a rectangle partitioned into multiple internal rectangles where fields like “Title”, “Approved by:”, “Version” and so forth appear as in a standard engineering diagram.
+
+### Identifiers
+1. Name
+
+### Attributes
+
+#### Name
+A descriptive name.
+
+**Type:** Title Block Pattern Name, based on Name
