@@ -6,6 +6,6 @@ This is typically a rectangle partitioned into multiple internal rectangles wher
 ### Attributes
 
 #### Name
-A descriptive name.
+A descriptive name like, `SE Simple` (systems engineering simple)
 
 **Type:** Title Block Pattern Name, based on Name
