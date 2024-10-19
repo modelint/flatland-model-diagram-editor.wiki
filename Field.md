@@ -3,7 +3,7 @@ A location within a Frame where an item of Metadata is placed.
 ### Identifiers
 1. Metadata + Frame + Sheet + Type
 
-Since the same unit of Metadata could be displayed both in a Boxed and an Open Field, we need the **Type** attribute to distinguish the two cases.
+Since the same unit of Metadata could be displayed both in a Boxed and an Open Field, we need the Type attribute to distinguish the two cases.
 
 ### Attributes
 
