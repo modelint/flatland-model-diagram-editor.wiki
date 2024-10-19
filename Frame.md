@@ -13,8 +13,12 @@ Since a Frame is custom fit to a Sheet and its orientation we will refer to a Fr
 
 ### Attributes
 
-No non-referential attributes.
-
 #### Name
+Describes the usage or organization affiliation, `Model Integration Open Source` or `Model Integration Proprietary`, as examples.
 
-**Type:** X, based on String
+**Type:** Frame Name, based on Name
+
+#### Orientation
+A Sheet positioned such that it is wider than it is tall (landscape) or taller than it is wide (portrait)
+
+**Type:** Portrait Landscape, [ portrait | landscape ]
