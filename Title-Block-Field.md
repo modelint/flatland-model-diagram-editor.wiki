@@ -1,4 +1,4 @@
-A Boxed Field is placed inside a Data Box within a Title Block Pattern.
+A Title Block Field is placed inside a Data Box within a Title Block Pattern.
 
 ### Identifiers
 1. Metadata + Frame + Sheet
