@@ -8,7 +8,7 @@ We need the additional Placement attribute here to distinguish possibly multiple
 ### Attributes
 
 #### Placement
-The location of the lower left corner of the [[Metadata]] when rendered on a [[Canvas]].
+The location of the lower left corner of the [[Metadata]] within its [[Frame]].
 
 #### Max area
 The maximum rectangular dimension to be used for rendering the Metadata.
