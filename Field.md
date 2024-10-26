@@ -7,11 +7,8 @@ Since the same unit of Metadata could be displayed both in a Boxed and an Open F
 
 ### Attributes
 
-#### Type
-
-The location in Canvas coordinates of the lower left corner where the Meta Data will be rendered.
-
-**Type:** Open Box `:: [ Open | Block ]`
+#### Placement
+The location of the lower left corner of the [[Metadata]] when rendered on a [[Canvas]].
 
 #### Max area
 The maximum rectangular dimension to be used for rendering the Metadata.
