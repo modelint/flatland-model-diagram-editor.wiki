@@ -12,7 +12,6 @@ Subsystem range: 300-325
 
 + [[Box]]
 + [[Box Placement]]
-+ [[Boxed Field]]
 + [[Compartment Box]]
 + [[Data Box]]
 + [[Envelope Box]]
@@ -28,6 +27,7 @@ Subsystem range: 300-325
 + [[Section Box]]
 + [[Sheet]]
 + [[Sheet Size Group]]
++ [[Title Block Field]]
 + [[Title Block Pattern]]
 + [[Title Block Placement]]
 
