@@ -1,9 +1,9 @@
 A location within a Frame where an item of Metadata is placed.
 
 ### Identifiers
-1. Metadata + Frame + Sheet + Type
+1. Metadata + Frame + Sheet + Orientation + Placement
 
-Since the same unit of Metadata could be displayed both in a Boxed and an Open Field, we need the Type attribute to distinguish the two cases.
+We need the additional Placement attribute here to distinguish possibly multiple placements of the same Metadata within a Frame. For example, `Title` might be rendered in both the top left corner and also somewhere inside a title block.
 
 ### Attributes
 
