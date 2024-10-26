@@ -12,7 +12,6 @@ Subsystem range: 300-325
 
 + [[Box]]
 + [[Box Placement]]
-+ [[Box Text Line]]
 + [[Boxed Field]]
 + [[Compartment Box]]
 + [[Data Box]]
@@ -24,6 +23,7 @@ Subsystem range: 300-325
 + [[Open Field]]
 + [[Partition]]
 + [[Partitioned Box]]
++ [[Region]]
 + [[Scaled Title Block]]
 + [[Section Box]]
 + [[Sheet]]
