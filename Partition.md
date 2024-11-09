@@ -14,3 +14,5 @@ For example, the illustration in [[Title Block Pattern]] shows a horizontal part
 Box `2` is above Box `3` so it is on the `up` side since it's lower left corner would have a greater y value.
 
 If the partition is vertical, as is the case with the split on Box `2` into Boxes `5` and `4`, the `up` side is on the right since Box `4`'s lower left x coordinate would have a greater value.
+
+**I realize that up/down seems a bit odd, but it is difficult to choose a name that works the same for horizontal and vertical orientations.**
