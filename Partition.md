@@ -13,4 +13,4 @@ The associated Partitioned Box is on this side of the Partition. If the value is
 For example, the illustration in [[Title Block Pattern]] shows a horizontal partition of Box `1` into Section Boxes `2` and `3`.
 Box `2` is above Box `3` so it is on the `up` side since it's lower left corner would have a greater y value.
 
-If the partition is vertical as is the case with the split on Box `2` into Boxes `5` and `4`, the `up` side is on the right since Box `4`'s lower left x coordinate would have a greater value.
+If the partition is vertical, as is the case with the split on Box `2` into Boxes `5` and `4`, the `up` side is on the right since Box `4`'s lower left x coordinate would have a greater value.
