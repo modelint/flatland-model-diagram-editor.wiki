@@ -2,7 +2,7 @@ This is typically a rectangle partitioned into multiple internal rectangles wher
 
 Here is a detailed example:
 
-[[images/sheet_subsystem/10_title_block_pattern.png]]
+[[images/sheet-subsystem/10_title_block_pattern.png]]
 
 
 ### Identifiers
