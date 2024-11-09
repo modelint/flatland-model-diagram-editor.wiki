@@ -1,16 +1,13 @@
 A Compartment Box is divided horizontally or vertically to yield two Partitioned Boxes.
 
 ### Identifiers
-1. ID + Pattern
+1. Partitioned box + Pattern + Side
+
+The Side attribute is included in the identifier to express the constraint that a Compartment Box is partitioned into exactly two Partitioned Boxes. Since the value of Side can be either `up` or `down`, there can only be two unique instances of Partition associated with any Compartment Box.
 
 ### Attributes
 
-#### Distance
-A fraction of the distance moving upward or rightward. For example, a Compartment Box split at `0.33` yields two Partitioned Boxes with the lower being one third the area of the upper Box. So the distance is always measured away from the lowest boundary coordinate value either vertically or horizontally.
+#### Side
+The associated Partitioned Box is on this side of the Partition. If the value is `up` the Parititoned Box is at a higher coordinate (x or y depending on the *[[Compartment Box]].Partition orientation*. And we assume an upper right cartesian quadrant.
 
-**Type:** Relative Distance
-
-#### Orientation
-This is the direction of the partition axis.
-
-**Type**: `[ horizontal | vertical ]`
+For example, the illustration in [[Title Block Pattern]] 
