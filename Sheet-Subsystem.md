@@ -1,4 +1,4 @@
-_mint.flatland.td.6 / Leon Starr / Version 0.8.5 / 24-11-9_
+_mint.flatland.td.6 / Leon Starr / Version 0.8.6 / 24-11-11_
 
 This subsystem considers the placement of graphics, title blocks and text fields on the sheet underlying a model diagram. This makes it possible to display metadata such as title, copyright, date, version etc.  All of this is in the Sheet Subsystem since the placement and sizing of these elements typically varies by sheet size.
 
@@ -16,6 +16,7 @@ Subsystem range: 300-325
 + [[Envelope Box]]
 + [[Field]]
 + [[Frame]]
++ [[Frame Style]]
 + [[Metadata]]
 + [[Partitioned Box]]
 + [[Region]]
@@ -30,6 +31,7 @@ Subsystem range: 300-325
 ##### Relationship descriptions
 + [[R300]]
 + [[R301]]
++ [[R302]]
 + [[R303]]
 + [[OR304]]
 + [[R306]]
