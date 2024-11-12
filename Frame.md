@@ -18,7 +18,4 @@ Describes the usage or organization affiliation, `Model Integration Open Source`
 
 **Type:** Frame Name, based on Name
 
-#### Orientation
-A Sheet positioned such that it is wider than it is tall (landscape) or taller than it is wide (portrait)
 
-**Type:** Portrait Landscape, [ portrait | landscape ]
