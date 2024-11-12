@@ -1,8 +1,10 @@
+To lay out the content of a Frame we need to know how it will be fitted to a given Sheet size and orientation. Given this information we can specify the precise position of the title block and metadata.
+
 ### Identifiers
 1. Frame + Sheet + Orientation
 
 For example, the `Blueprint` Frame laid out in `Landscape` orientation on an `A1` Sheet (`Blueprint-A1-Landscape`) is distinct from
-`Blueprint-A1-Portrait`
+`Blueprint-A1-Portrait`.
 
 ### Attributes
 
