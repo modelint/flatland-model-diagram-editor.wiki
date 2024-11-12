@@ -1,6 +1,9 @@
 ### Identifiers
 1. Frame + Sheet + Orientation
 
+For example, the `Blueprint` Frame laid out in `Landscape` orientation on an `A1` Sheet (`Blueprint-A1-Landscape`) is distinct from
+`Blueprint-A1-Portrait`
+
 ### Attributes
 
 #### Orientation
