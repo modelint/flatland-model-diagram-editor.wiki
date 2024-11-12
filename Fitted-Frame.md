@@ -1,4 +1,4 @@
-To lay out the content of a Frame we need to know how it will be fitted to a given Sheet size and orientation. Given this information we can specify the desired coordinates of the title block and metadata.
+To lay out the content of a Frame we need to know how it will be fitted to a given Sheet size and orientation. Given this information we can specify the desired coordinates of a title block and any metadata displayed outside the title block.
 
 ### Identifiers
 1. Frame + Sheet + Orientation
