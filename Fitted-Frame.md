@@ -3,6 +3,7 @@
 
 ### Attributes
 
-#### Name
+#### Orientation
+A Sheet positioned such that it is wider than it is tall (landscape) or taller than it is wide (portrait)
 
-**Type:** X, based on String
+**Type:** Portrait Landscape, [ portrait | landscape ]
