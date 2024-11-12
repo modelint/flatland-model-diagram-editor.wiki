@@ -4,6 +4,7 @@
 ### Attributes
 
 #### Orientation
-A Sheet positioned such that it is wider than it is tall (landscape) or taller than it is wide (portrait)
+
+The Frame is fitted to a Sheet in either a landscape (wide) or a portrait (tall) orientation.
 
 **Type:** Portrait Landscape, [ portrait | landscape ]
