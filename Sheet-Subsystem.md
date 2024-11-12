@@ -2,6 +2,8 @@ _mint.flatland.td.6 / Leon Starr / Version 0.9.0 / 24-11-12_
 
 This subsystem considers the placement of graphics, title blocks and text fields on the sheet underlying a model diagram. This makes it possible to display metadata such as title, copyright, date, version etc.  All of this is in the Sheet Subsystem since the placement and sizing of these elements typically varies by sheet size.
 
+*update to 0.9.0 in progress now*
+
 Subsystem range: 300-325
 
 #### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/sheet_subsystem_class_diagram.pdf)
