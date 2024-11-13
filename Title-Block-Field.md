@@ -1,4 +1,4 @@
-A Title Block Field is placed inside a Data Box within a Title Block Pattern.
+Unlike a [[Free Field]], the exact position of a Title Block Field is not specified directly by the user. Instead, a Title Block Field is placed in a Region of a Data Box within a Title Block Pattern. Then the position matches that computed for the associated Region.
 
 ### Identifiers
 1. Metadata + Frame
