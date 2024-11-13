@@ -2,6 +2,7 @@ A Box that is not further partitioned, but is instead intended to wrap presented
 
 ### Identifiers
 1. ID + Pattern
+2. Name + Pattern
 
 ### Attributes
 
