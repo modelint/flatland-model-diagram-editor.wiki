@@ -3,7 +3,7 @@ Unlike a [[Free Field]], the exact position of a [[Title Block Field]] is not sp
 ### Identifiers
 1. Metadata + Frame
 
-A Metadata Item appears at most once within a Frame's Title Block.
+A [[Metadata Item]] appears at most once within a Frame's Title Block.
 
 ### Attributes
 
