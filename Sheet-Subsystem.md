@@ -21,6 +21,7 @@ Subsystem range: 300-325
 + [[Frame]]
 + [[Frame Style]]
 + [[Framed Title Block]]
++ [[Free Field]]
 + [[Metadata Item]]
 + [[Partitioned Box]]
 + [[Region]]
