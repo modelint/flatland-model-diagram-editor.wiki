@@ -18,7 +18,6 @@ Subsystem range: 300-325
 + [[Envelope Box]]
 + [[Fitted Frame]]
 + [[Frame]]
-+ [[Frame Style]]
 + [[Framed Title Block]]
 + [[Free Field]]
 + [[Metadata Item]]
