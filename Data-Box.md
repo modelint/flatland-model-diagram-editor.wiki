@@ -11,9 +11,15 @@ How text is aligned vertically and horizontally.
 
 **Type:** VH Align `:: ([ T | C | B ], [L | C | R])`
 
-#### Style
-Text styles (font, weight, etc) to be applied within this Data Box.
+#### Name
+A descriptive name defining the kind of information, purpose or location of this box.
+This name will be used to choose an appropriate style for displaying its text.
+
+A name like `minor descriptive` or `versioning` or `rightmost bottom box`.  All content in all Regions of this Data Box will use the same
+style selected by this name.
+
+Style selection is outside the scope of the Flatland domain and is configured in the tablet service domain.
 
 
-**Type:** Box Style Name, based on Name
+**Type:** Data Box Name, based on Name
 
