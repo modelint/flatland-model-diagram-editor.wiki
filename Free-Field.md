@@ -1,6 +1,6 @@
-A location within a Fitted Frame, but outside of any title block, where an item of Metadata is positioned.
+A location within a Fitted Frame, but outside of any title block, where a Metadata Item is positioned.
 
-It's called 'free' because its location is not determined by a box within a title block.
+This type of field called 'free' because its location is not determined by a [[Data Box] within a title block.
 
 ### Identifiers
 1. Metadata + Frame + Sheet + Orientation
