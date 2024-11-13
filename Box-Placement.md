@@ -9,11 +9,11 @@ So a Box Placement represents the position and extent computed based on these tw
 
 
 #### Placement
-The location of the lower left corner of the  Box in Canvas coordinates.
+The computed location of the lower left corner of the  Box in Canvas coordinates.
 
 **Type:** Position
 
 #### Box size
-The height and width of the Box
+The computed height and width of the Box
 
 **Type:** Rect Size
