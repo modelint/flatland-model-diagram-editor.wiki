@@ -1,4 +1,4 @@
-The dimensions of a Title Block and all of the Boxes it contains can be determined for a given Sheet Size Group. A Title Block Pattern is defined as a set of relative Box sizes. The actual Box sizes are determined by ratios relative to the Envelope Box. The size of the Envelope Box is determined by choosing a size that works for a given Sheet Size Group and saving it as a Scaled Title Block.
+The dimensions of a [[Title Block Pattern]] and all of the [[Box]]es it contains can be determined for a given [[Sheet Size Group]]. A Title Block Pattern is defined as a set of relative Box sizes. The actual Box sizes are determined by ratios relative to the [[Envelope Box]]. The extent of the Envelope Box is determined by choosing a size that works for a given Sheet Size Group and saving it as a Scaled Title Block.
 
 ### Identifiers
 1. Title block pattern + Sheet size group
