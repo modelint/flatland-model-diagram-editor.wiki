@@ -1,9 +1,7 @@
-A location within a Frame where an item of Metadata is placed.
+A location within a Fitted Frame where an item of Metadata is positioned.
 
 ### Identifiers
-1. Metadata + Frame + Sheet + Orientation + Placement
-
-We need the additional Placement attribute here to distinguish possibly multiple placements of the same Metadata within a Frame. For example, `Title` might be rendered in both the top left corner and also somewhere inside a title block.
+1. Metadata + Frame + Sheet + Orientation
 
 ### Attributes
 
