@@ -1,4 +1,4 @@
-Information that can be displayed in the Frame of a model diagram other than the model itself.
+A unit of information such as `Title` or `Version` that is typically displayed either in a designated area like a title block or somewhere around the perimeter of a diagram.
 
 
 ### Identifiers
