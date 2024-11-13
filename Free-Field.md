@@ -8,9 +8,9 @@ It's called 'free' because its location is not determined by a box within a titl
 ### Attributes
 
 #### Placement
-The coordinates of the lower left corner of the [[Metadata Item]] within its [[Fitted Frame]].
+Since we aren't using a title block as a point of reference, the position of a Free Field is done explicitly by the user. Here we specify the position of the lower left corner of the displayed Metadata Item.
 
 #### Max area
-The maximum rectangular dimension to be used for rendering the Metadata.
+The maximum rectangular dimension to be used for rendering the Metadata Item.
 
 **Type:** Rect Size
