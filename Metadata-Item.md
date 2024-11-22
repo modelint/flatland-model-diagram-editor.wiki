@@ -10,3 +10,8 @@ A unit of information such as `Title` or `Version` that is typically displayed e
 A name that reflects the content to be inserted in a Frame such as `Modification date`, `Author`, `Organization Logo`.
 
 **Type:** Metadata Name, based on Name
+
+#### Media
+Two types of media are supported for metadata content, text and images. Items like `Author`, `Version`, and so forth are typically text while `Organization logo` would probably be an image.
+
+**Type:** Image_Text `:: [ image | text ]`
