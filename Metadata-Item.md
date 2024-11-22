@@ -14,6 +14,6 @@ A name that reflects the content to be inserted in a Frame such as `Modification
 #### Media
 Two types of media are supported for metadata content, text and images. Items like `Author`, `Version`, and so forth are typically text while `Organization logo` would probably be an image.
 
-We defer any file or graphics specific handling based on the type of media to the Tablet domain.
+We delegate any file or graphics specific handling based on the type of media to the Tablet domain.
 
 **Type:** Image_Text `:: [ image | text ]`
