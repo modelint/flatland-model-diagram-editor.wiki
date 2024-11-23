@@ -3,6 +3,15 @@ such as A1, Tabloid or 8.5 x 11. It represents the total space where any drawing
 Typically, though, a margin is specified to preserve empty space along the edges of the Canvas.
 The margin can be set to zero all the way around if desired.
 
+### Identifiers
+1. ID
+
+### Attributes
+
+#### Name
+
+**Type:** X, based on String
+
 
         - Orientation (str) -- *portrait* or *landscape*
         - Size (Rect_Size) -- The size in points as a Rect_Size named tuple
