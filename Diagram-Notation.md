@@ -1,0 +1,1 @@
+ Notation supported by the Flatland draw engine to render Diagrams of a given Diagram Type. See [[R32]] for more details.
