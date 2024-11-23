@@ -8,6 +8,29 @@ Subsystem range: 1-49
 
 ##### Class descriptions
 
++ [[Annotation Layout]]
++ [[Block]]
++ [[Canvas]]
++ [[Cell]]
++ [[Cell Occupation]]
++ [[Column]]
++ [[Compartment]]
++ [[Compartment Type]]
++ [[Data Compartment]]
++ [[Diagram]]
++ [[Diagram Notation]]
++ [[Diagram Type]]
++ [[Field Spec]]
++ [[Grid]]
++ [[Layout Specification]]
++ [[Node]]
++ [[Node Type]]
++ [[Non Spanning Node]]
++ [[Notation]]
++ [[Row]]
++ [[Spanning Node]]
++ [[Text Line]]
++ [[Title Compartment]]
 
 
 ##### Relationship descriptions
