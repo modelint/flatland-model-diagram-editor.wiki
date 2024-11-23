@@ -5,9 +5,8 @@ A standard (supported by a large or small community) set of symbols used for dra
 
 ### Attributes
 
-A name such as `xUML`, `UML`, `Starr`, `Shlaer-Mellor`, etc.
-
-
 #### Name
+
+A name such as `xUML`, `UML`, `Starr`, `Shlaer-Mellor`, etc.
 
 **Type:** Notation Name, based on Name
