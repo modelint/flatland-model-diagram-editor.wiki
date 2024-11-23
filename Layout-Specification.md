@@ -16,3 +16,21 @@ In this version there is assumed to be only a single specification instance, so 
 The distance from each canvas edge that may not be occupied by the Diagram.
 
 **Type:** Padding
+
+#### Default diagram origin
+
+The lower left corner of the Diagram in Canvas coordinates.
+
+**Type:** Position
+
+#### Default cell padding
+
+The distance from each Cell edge inward that may not be occupied by any Node. This prevents two Nodes in adjacent Cells from being too close together.
+
+**Type:** Padding
+
+#### Default cell alignment
+
+The horizontal and vertical alignment of a Node in its Cell or Cells.
+
+**Type:** Padding
