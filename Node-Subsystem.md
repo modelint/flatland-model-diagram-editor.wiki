@@ -35,7 +35,7 @@ Subsystem range: 1-49
 
 ##### Relationship descriptions
 
-+ [[R1]]
++ [[OR1]]
 + [[R2]]
 + [[R3]]
 + [[R4]]
