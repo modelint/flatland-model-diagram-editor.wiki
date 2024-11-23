@@ -8,14 +8,38 @@ The margin can be set to zero all the way around if desired.
 
 ### Attributes
 
-#### Name
+#### ID
 
-**Type:** X, based on String
+A unique numeric value.
 
+**Type:** Canvas ID, based on Nominal
 
-        - Orientation (str) -- *portrait* or *landscape*
-        - Size (Rect_Size) -- The size in points as a Rect_Size named tuple
-        - Margin (Padding) -- The default amount of space surrounding a Node in a Cell
-        - Diagram (obj) -- Instance of Diagram drawn on this Canvas
-        - Tablet (obj) -- This is a proxy for the underlying graphics drawing context
-        - Show_margin (boolean) -- Draw the margin? For diagnostic purposes only
+#### Orientation
+
+Standard sheet orientation with `landscape` indicating that the length is greater than the height.
+
+**Type:** Portrait Landscape `:: [ portrait | landscape ]`
+
+#### Size
+
+Length and width of the Canvas in points
+
+**Type:** Rect Size
+
+#### Margin
+
+The default amount of space surrounding a Node in a Cell
+
+**Type:** Padding
+
+#### Color
+
+The user specified background color.
+
+**Type:** Color Name
+
+#### Show margin
+
+Whether or not to draw the margin. (for diagnostic purposes)
+
+**Type:** Boolean
