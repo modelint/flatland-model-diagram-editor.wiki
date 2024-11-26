@@ -30,7 +30,7 @@ Distances from cell to drawn node boundaries
 
 #### Cell alignment
 
-Default alignment for any placed node (can be overidden locally by node)
+Default alignment for any placed node (can be overidden locally by node
 
 
 **Type:** Alignment
