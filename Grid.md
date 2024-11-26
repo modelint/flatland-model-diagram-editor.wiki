@@ -16,3 +16,16 @@ So the Grid defines a coordinate system for the cplace of Nodes.
 It starts out empty, with no Rows or Columns and only an origin. Each loaded Node specifies a desired
 grid coordinate. The Grid then extends by the necessary (if any) Rows and Columns to create a place
 to position the Node.
+
+### Identifiers
+1. ID
+
+### Attributes
+
+#### Cell padding
+
+**Type:** Padding
+
+#### Cell alignment
+
+**Type:** Alignment
