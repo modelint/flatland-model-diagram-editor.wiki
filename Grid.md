@@ -1,4 +1,4 @@
-Positioning nodes in a drawing tool typically involves pixel level cplace which
+Positioning nodes in a drawing tool typically involves pixel level placement which
 is overkill for most types of model drawings. To get straight lines you need to fidget
 the pixel level position and alignment. Some tools let you snap to a grid, but the grid
 is usually fine grained to make it possible to position the node connectors.
@@ -14,5 +14,5 @@ them span multiple Rows or Columns.
 So the Grid defines a coordinate system for the cplace of Nodes.
 
 It starts out empty, with no Rows or Columns and only an origin. Each loaded Node specifies a desired
-cplace coordinate. The Grid then extends by the necessary (if any) Rows and Columns to create a place
+grid coordinate. The Grid then extends by the necessary (if any) Rows and Columns to create a place
 to position the Node.
