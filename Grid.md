@@ -24,8 +24,13 @@ to position the Node.
 
 #### Cell padding
 
+Distances from cell to drawn node boundaries
+
 **Type:** Padding
 
 #### Cell alignment
+
+Default alignment for any placed node (can be overidden locally by node)
+
 
 **Type:** Alignment
