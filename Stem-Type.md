@@ -7,7 +7,7 @@ Characteristics of primary interest are the semantics and notation and any other
 ### Identifiers
 1. Name + Diagram type
 
-Stem Type Names are unique to each Diagram Type by policy
+Stem Type Names are unique to each Diagram Type by policy.
 
 ### Attributes
 
