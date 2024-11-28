@@ -1,3 +1,11 @@
+_mint.flatland.td.2 / Leon Starr / Version 1.3.2 / 21-5-11_
+
 This subsystem describes the overall geometry for all connector types as well as the placement of symbols and labels on connector stems.
 
-Relationship numbering range: R50-R99
+Subsystem range range: 50-99
+
+#### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/connector_subsystem_class_diagram.pdf)
+
+##### Class descriptions
+
+##### Relationship descriptions
