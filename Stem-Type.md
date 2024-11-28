@@ -14,3 +14,15 @@ Characteristics of primary interest are the semantics and notation and any other
 Describes the type of Node to which a Stem will be attached such as to state or association class.
 
 **Type:** Stem Type Name, based on Name
+
+#### About
+A description of the purpose and usage of this Stem Type
+
+**Type:** Description
+
+#### Minimum length
+A Stem of this type can never be shorter than this length. This keeps a bend or the Diagram edge from getting too close to the Node face. You wouldn’t want to bend at 90 degrees less than a point away from a Node face, for example.
+
+This value also serves to provide a default distance between the Root and Vine Ends, thus readily establishing the coordinate of the Vine End (assuming the Stem’s Vine end isn’t based on some other factor. In the case of a Tertiary Stem in a Binary Connector, for example, the Vine End will extend out to the nearest normal connector line, thus exceeding the Minimum Length  usually.
+
+**Type:** Distance
