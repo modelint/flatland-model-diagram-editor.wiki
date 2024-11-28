@@ -10,6 +10,7 @@ Subsystem range range: 50-99
 
 + [[Connector]]
 + [[Connector Type]]
++ [[Decorated Stem]]
 + [[Stem Semantic]]
 + [[Stem Signification]]
 + [[Stem Type]]
