@@ -9,6 +9,7 @@ Subsystem range range: 50-99
 ##### Class descriptions
 
 + [[Connector]]
++ [[Connector Style]]
 + [[Connector Type]]
 
 
