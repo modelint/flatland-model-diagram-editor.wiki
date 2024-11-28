@@ -47,4 +47,6 @@
 
 ### [[Sheet Subsystem]]
 ### [[Node Subsystem]]
+### [[Connector Subsystem]]
+### [[Binary Connector Subsystem]]
 
