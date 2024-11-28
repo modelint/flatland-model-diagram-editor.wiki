@@ -9,7 +9,3 @@ Connectors are ordinarily drawn as un-patterned lines. If the lines in a Connect
 The stroke style to use when drawing the Connector lines.
 
 **Type:** Stroke Style
-
-#### Name
-
-**Type:** X, based on String
