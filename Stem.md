@@ -14,8 +14,25 @@ Now two Stems may share the same Root end position on a Node Face. Same coincide
 
 ### Attributes
 
-No non-referential attributes.
+#### ID
 
-#### Name
+Distinguishes one Stem from another within the same Connector.
 
-**Type:** X, based on String
+**Type:** Stem ID, based on Nominal
+
+#### Face
+The side of the Node where the Stem is anchored.
+
+**Type:** Node Face `:: [ Top | Bottom | Right | Left ]`
+
+#### Root end
+The point on the attached Node face where the Stem root is anchored.
+
+[[images/connector-subsystem/10_stem.png]]
+
+**Type:** Position
+
+#### Vine end
+The point where the Stem vine ends away from the attached Node. See figure in **Root end** description.
+
+**Type:** Position  
