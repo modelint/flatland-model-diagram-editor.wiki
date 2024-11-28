@@ -16,4 +16,15 @@ On a state machine diagram, for example, the line that touches a state Node (roo
 
 In the case of a deletion transition on a state machine diagram, the root end of the Stem attached to the Node is undecorated while its opposite vine end features a dot filled circle.
 
+### Identifiers
+1. Name
+
+### Attributes
+
+#### Name
+
+A name that reflects the meaning (semantic) of the Stem termination such as “target state” (goes to this state) or “Mc mult” (many conditional multiplicity) or “final psuedo-state”. Care is taken to describe meaning and not notation.
+
+**Type:** Stem Semantic Name, based on Name
+
 
