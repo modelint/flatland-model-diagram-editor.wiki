@@ -5,7 +5,7 @@ See [[R58]] description for more details.
 ### Identifiers
 1. Stem type + Semantic + Diagram type + Notation + Symbol + End
 
-The End attribute distinguishs the -M associative multiplicity.
+The **End** attribute distinguishs the -M associative multiplicity.
 
 
 ### Attributes
