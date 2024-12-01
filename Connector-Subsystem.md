@@ -11,6 +11,7 @@ Subsystem range range: 50-99
 + [[Anchored Stem]]
 + [[Annotation]]
 + [[Connector]]
++ [[Connector Layout Specification]]
 + [[Connector Type]]
 + [[Decorated Stem]]
 + [[Rendered Label]]
