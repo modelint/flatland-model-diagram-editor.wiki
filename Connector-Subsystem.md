@@ -8,6 +8,7 @@ Subsystem range range: 50-99
 
 ##### Class descriptions
 
++ [[Anchored Stem]]
 + [[Annotation]]
 + [[Connector]]
 + [[Connector Type]]
