@@ -8,6 +8,20 @@ Subsystem range range: 100-149
 
 ##### Class descriptions
 
++ [[Anchored Binary Stem]]
++ [[Bend]]
++ [[Bending Binary Connector]]
++ [[Binary Connector]]
++ [[Binary Stem]]
++ [[Corner]]
++ [[Counterpart Binary Stem]]
++ [[Floating Binary Stem]]
++ [[Lane]]
++ [[Path]]
++ [[Projecting Binary Stem]]
++ [[Reflexive Binary Connector]]
++ [[Straight Binary Connector]]
++ [[Ternary Stem]]
 
 
 ##### Relationship descriptions
