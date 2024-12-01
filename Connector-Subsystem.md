@@ -1,4 +1,4 @@
-_mint.flatland.td.2 / Leon Starr / Version 1.3.2 / 21-5-11_
+_mint.flatland.td.2 / Leon Starr / Version 1.4.0 / 24-12-1_
 
 This subsystem describes the overall geometry for all connector types as well as the placement of symbols and labels on connector stems.
 
