@@ -15,7 +15,7 @@ The name of the model level relationship such as “Transition” or “Generali
 
 #### About
 
-Describes the purpose and usage of this Connector Typ
+Describes the purpose and usage of this Connector Type
 
 **Type:** Description, based on Text
 
