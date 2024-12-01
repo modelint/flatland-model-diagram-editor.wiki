@@ -25,14 +25,8 @@ When a new empty column must be added to to accommodate a Path in a Connector us
 
 **Type:** Distance
 
-
 #### Default new path row height
 When a new empty row must be added to to accommodate a Path in a Connector use this initial height.
-
-**Type:** Distance
-
-#### Runaround lane width
-When a new empty row or column must be added to accommodate a Path that bends outside the grid, this is the initial height or width to use in creating that Lane.
 
 **Type:** Distance
 
