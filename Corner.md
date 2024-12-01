@@ -7,7 +7,7 @@ No two corners may overlap
 
 2. Location + Connector
 
-(super identifier to support [R111] )
+(super identifier to support [[R111]] )
 
 ### Attributes
 
