@@ -13,6 +13,12 @@ The name of the model level relationship such as “Transition” or “Generali
 
 **Type:** Connector Type Name, based on Name
 
+#### About
+
+Describes the purpose and usage of this Connector Typ
+
+**Type:** Description, based on Text
+
 #### Geometry
 
 This describes the way that a Connector is drawn, pulling together all of its Stems. Many geometries are possible, but only a handful are supported which should cover a wide range of diagramming possibilities.
