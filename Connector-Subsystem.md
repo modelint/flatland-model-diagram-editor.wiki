@@ -21,6 +21,7 @@ Subsystem range range: 50-99
 + [[Stem Semantic]]
 + [[Stem Signification]]
 + [[Stem Type]]
++ [[Unary Connector]]
 
 
 ##### Relationship descriptions
