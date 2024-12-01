@@ -20,6 +20,12 @@ The number of ruts where Path can be defined in a Lane. These work like stem/anc
 
 **Type:** Odd Quantity `::` Odd Integer \> 0
 
+#### Default new path col width
+When a new empty column must be added to to accommodate a Path in a Connector use this initial width.
+
+**Type:** Distance
+
+
 #### Default new path row height
 When a new empty row must be added to to accommodate a Path in a Connector use this initial height.
 
