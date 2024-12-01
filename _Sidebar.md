@@ -25,7 +25,7 @@
 * [nodes](https://github.com/modelint/flatland-model-diagram-editor/wiki/nodes-section)
 
 #### Connectors section
-* [unary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/unary-connector)
+* [unary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/unary-connectors)
 * [binary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/binary-connector)
 * [ternary connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/ternary-connector)
 * [tree connector](https://github.com/modelint/flatland-model-diagram-editor/wiki/tree-connector)
