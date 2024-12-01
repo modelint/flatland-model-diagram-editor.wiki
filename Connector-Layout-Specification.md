@@ -35,3 +35,9 @@ When a new empty row must be added to to accommodate a Path in a Connector use t
 When a new empty row or column must be added to accommodate a Path that bends outside the grid, this is the initial height or width to use in creating that Lane.
 
 **Type:** Distance
+
+#### Default unary branch length
+
+The distance from the root end on the Node face to the vine end just before any vine end shape decorations are drawn
+ 
+**Type:** Distance
