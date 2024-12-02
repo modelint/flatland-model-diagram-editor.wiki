@@ -7,9 +7,4 @@ See [[R55]] description for more details.
 
 ### Attributes
 
-#### Stroke
-This is the style used to draw the Stem where it isn’t occluded by any Symbols. In most cases it is probably just the default connector style. But in at least the case of an `xUML- associative mult` Decorated Stem, a dashed line is typically drawn.
-
-*Note: This property is really in the Tablet domain, so we need to remove it once the mapping is worked out*
-
-**Type:** Stroke Style
+No non-referential attributes
