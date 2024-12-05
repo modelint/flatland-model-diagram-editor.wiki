@@ -1,3 +1,6 @@
+In the UML notation, short text notation is often displayed next to [[Stems]]. On a class diagram, for example, the text `1..*` signifies `one to many, unconditional`, corresponding to the `M mult` Stem Signification.
+
+
 The application of a Label to a Decorated Stem is an Annotation. Whereas a Decoration is drawn on a Stem on one end or the other (root or vine), a Label is offset from the Stem so that it doesn’t overlap the Stem line and is positioned relative to the Node face where the Stem is attached.
 
 ### Identifiers
