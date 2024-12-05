@@ -19,7 +19,7 @@ Subsystem range range: 50-99
 + [[Label]]
 + [[Rendered Label]]
 + [[Stem]]
-+ [[Stem End Decoration]]
++ [[Stem Notation]]
 + [[Stem Semantic]]
 + [[Stem Signification]]
 + [[Stem Type]]
