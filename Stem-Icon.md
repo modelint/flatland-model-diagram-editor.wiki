@@ -3,8 +3,8 @@
 
 ### Attributes
 
-No non-referential attributes.
+#### Growth
 
-#### Name
+The coordinate of the base of the Stem Icon. This is the location opposite the attached [[Node]] face.
 
-**Type:** X, based on String
+**Type:** Position
