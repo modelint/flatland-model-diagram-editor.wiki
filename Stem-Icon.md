@@ -1,5 +1,5 @@
 ### Identifiers
-1. ID
+1. Stem + Connector
 
 ### Attributes
 
