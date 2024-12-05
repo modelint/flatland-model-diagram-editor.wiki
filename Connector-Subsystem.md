@@ -2,8 +2,6 @@ _mint.flatland.td.2 / Leon Starr / Version 1.5.0 / 24-12-5_
 
 This subsystem describes the overall geometry for all connector types as well as the placement of symbols and labels on connector stems.
 
-*Note: 24-12-5 / In progress of migrating and updating for flatland 3*
-
 Subsystem range range: 50-99
 
 #### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/connector_subsystem_class_diagram.pdf)
