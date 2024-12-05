@@ -1,3 +1,5 @@
+An icon rendered on the Diagram.
+
 ### Identifiers
 1. Stem + Connector
 
