@@ -1,8 +1,8 @@
-_mint.flatland.td.2 / Leon Starr / Version 1.4.1 / 24-12-2_
+_mint.flatland.td.2 / Leon Starr / Version 1.5.0 / 24-12-5_
 
 This subsystem describes the overall geometry for all connector types as well as the placement of symbols and labels on connector stems.
 
-*Note: 24-12-2 / In progress of migrating and updating for flatland 3*
+*Note: 24-12-5 / In progress of migrating and updating for flatland 3*
 
 Subsystem range range: 50-99
 
