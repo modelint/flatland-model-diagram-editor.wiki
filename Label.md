@@ -2,7 +2,7 @@ In the UML notation, short text notation is often displayed next to [[Stem]]s. O
 
 So a *label* is a short, fixed, unit of text positioned adjacent to a Stem for a given [[Diagram Notation]].
 
-We want to ensure that each Label is positioned at a consistent offset from both the Stem and attached [[Node]] face. This avoids any ugly text overlapping a [[Connector]] path or Node.
+We want to ensure that each Label is positioned at a consistent offset from both the Stem and attached [[Node]] face. This avoids any ugly text drawn on top of a [[Connector]] path or Node.
 
 ### Identifiers
 1. Stem type + Semantic + Diagram type + Notation
