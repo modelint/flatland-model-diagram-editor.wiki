@@ -7,4 +7,8 @@ See [[R55]] description for more details.
 
 ### Attributes
 
-No non-referential attributes
+#### Icon
+
+Whether or not this notation specifies an iconic (graphic) representation such as an arrow head or some other symbol. The actual symbol definition is delegated to the Tablet domain.
+
+**Type:** Boolean 
