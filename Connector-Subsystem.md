@@ -17,6 +17,7 @@ Subsystem range range: 50-99
 + [[Floating Stem]]
 + [[Label Placement Specification]]
 + [[Stem]]
++ [[Stem Icon]]
 + [[Stem Label]]
 + [[Stem Notation]]
 + [[Stem Semantic]]
