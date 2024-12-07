@@ -1,5 +1,7 @@
 For a given Notation, certain Stem Types are named. For each case we can establish the uniform placement of such names relative to the associated Stems.
 
+[[images/10_stem_name_specification.png]]
+
 ### Identifiers
 1. Name
 
