@@ -10,7 +10,7 @@ For a given Notation, certain Stem Types are named. For each case we can establi
 #### End
 The end of the Stem where the name is placed.
 
-Type: `[ vine | root ]`
+**Type:** `[ vine | root ]`
 
 #### Vertical axis buffer
 
@@ -18,7 +18,7 @@ The buffer ensures that there is consistent whitespace between the name and the 
 
 In the vertical case, this is the vertical distance from a horizontally aligned Stem.
 
-Type: Distance
+**Type:** Distance
 
 #### Horizontal axis buffer
 
@@ -26,7 +26,7 @@ Same concept as for **Vertical axis buffer**.
 
 In the horizontal case, this is the horizontal distance from a vertically aligned Stem.
 
-Type: Distance
+**Type:** Distance
 
 #### Vertical end buffer
 
@@ -36,21 +36,21 @@ In general the distance should never be zero since there is a risk that the name
 
 A vertical end buffer is associated with a vertical connector line segment where the name will be to the right or left of the line
 
-Type: Distance
+**Type:** Distance
 
 #### Horizontal end buffer
 
 Same concept as the **Vertical end buffer** except that this is the horizontal gap, right or left, of a vertical connector line segment.
 
-Type: Distance
+**Type:** Distance
 
 #### Default name
 A text value to be used in case the user does not supply a name.
 
-Type: Text
+**Type:** Text
 
 #### Optional
 Whether or not the name is required or optional. If required and no name is supplied a warning can be raised and the default name applied.
 
-Type: Boolean
+**Type:** Boolean
 
