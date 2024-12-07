@@ -1,13 +1,12 @@
 The user may supply a name for any or all Connectors in a Diagram. On a class diagram, for example, the user would specify names like R2, R35, etc. for each relationship Connector.
 
 ### Identifiers
-1. ID
+1. Connector 
 
 ### Attributes
 
 #### Name
 The user supplied name to be drawn on or near the Connector axis.
-
 Type: Text
 
 #### Bend
