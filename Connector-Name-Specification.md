@@ -15,20 +15,20 @@ This buffer is the vertical gap above or below a horizontal connector bend. The 
 
 If the value is zero, the name is drawn centered on top of the Connector with a solid fill around the text so that the connector line is never drawn through the text.
 
-Type: Distance
+**Type:** Distance
 
 #### Horizontal axis buffer
 
 Same concept as the **Vertical axis buffer** except that this is the horizontal gap, right or left, of a vertical connector bend.
 
-Type: Distance
+**Type:** Distance
 
 #### Default name
 A text value to be used in case the user does not supply a name.
 
-Type: Text
+**Type:** Text
 
 #### Optional
 Whether or not the name is required or optional. If required and no name is supplied a warning can be raised and the default name applied.
 
-Type: Boolean
+**Type:** Boolean
