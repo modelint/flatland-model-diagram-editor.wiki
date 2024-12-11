@@ -3,7 +3,7 @@ A Diagram Notation may specify that a given Connector Type be named along with t
 The name of a Connector is not associated with any particular end of the Connector. In that case you would use a Stem name instead.
 
 ### Identifiers
-1. Connector type + Notation + Diagram type
+1. Name + Notation + Diagram type
 
 ### Attributes
 
@@ -18,12 +18,6 @@ The buffer ensures that there is a minimum distance between the name and either 
 The buffer ensures that there is a minimum distnace between the name and any nearby Node face.
 
 **Type:** Buffer Distance
-
-#### Max bend overrun
-
-A Connector Name may be situated near a Bend. In some cases we may push the Connector past the bend. This is the maximum distance beyond the bend where the name may be displayed.
-
-**Type:** Distance
 
 #### Default name
 A text value to be used in case the user does not supply a name.
