@@ -7,8 +7,6 @@ The name of a Connector is not associated with any particular end of the Connect
 
 ### Attributes
 
-### Attributes
-
 #### Axis buffer
 
 The buffer ensures that there is a minimum distance between the name and either the connector line or a nearby [[Stem Icon]].
