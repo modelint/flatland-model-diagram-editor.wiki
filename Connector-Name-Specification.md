@@ -3,23 +3,27 @@ A Diagram Notation may specify that a given Connector Type be named along with t
 The name of a Connector is not associated with any particular end of the Connector. In that case you would use a Stem name instead.
 
 ### Identifiers
-1. Name
+1. Connector type + Notation + Diagram type
 
 ### Attributes
 
-#### Vertical axis buffer
+### Attributes
 
-The buffer ensures that there is consistent whitespace between the name and the connector axis. For example, all names for a given Connector Type can be drawn with 7 points of empty space above or below the Connector line segment.
+#### Axis buffer
 
-This buffer is the vertical gap above or below a horizontal connector bend. The distance is measured from the edge of the text bounding box closest to the adjacent connector axis.
+The buffer ensures that there is a minimum distance between the name and either the connector line or a nearby [[Stem Icon]].
 
-If the value is zero, the name is drawn centered on top of the Connector with a solid fill around the text so that the connector line is never drawn through the text.
+**Type:** Buffer Distance, (h: Distance, v: Distance)
 
-**Type:** Distance
+#### Face buffer
 
-#### Horizontal axis buffer
+The buffer ensures that there is a minimum distnace between the name and any nearby Node face.
 
-Same concept as the **Vertical axis buffer** except that this is the horizontal gap, right or left, of a vertical connector bend.
+**Type:** Buffer Distance
+
+#### Max bend overrun
+
+A Connector Name may be situated near a Bend. In some cases we may push the Connector past the bend. This is the maximum distance beyond the bend where the name may be displayed.
 
 **Type:** Distance
 
@@ -32,3 +36,4 @@ A text value to be used in case the user does not supply a name.
 Whether or not the name is required or optional. If required and no name is supplied a warning can be raised and the default name applied.
 
 **Type:** Boolean
+
