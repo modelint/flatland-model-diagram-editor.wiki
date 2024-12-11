@@ -7,11 +7,6 @@ For a given Notation, certain Stem Types are named. For each case we can establi
 
 ### Attributes
 
-#### End
-The end of the Stem where the name is placed.
-
-**Type:** `[ vine | root ]`
-
 #### Axis buffer
 
 The buffer ensures that there is a minimum distance between the name and either the connector line or a nearby [[Stem Icon]].
