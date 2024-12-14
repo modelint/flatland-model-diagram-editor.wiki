@@ -28,18 +28,16 @@ For a `class mult` Stem Type, we just draw it the default length which is enough
 
 Another fixed length example is a Unary Stem such as an `initial transition` in a `state machine` Diagram Type. Here we can just draw the connector a fixed distance away from the `initial state` node.
 
-A [[Ternary Stem]], on the other hand, is drawn from its root on a node face to meet a `binary assoc` Connector axis. So the length to the axis must be computed, but it must exceed the specified *Minimum length* described below.
+A [[Ternary Stem]] like `associative mult`, on the other hand, is drawn from its root on a node face to meet a `binary assoc` Connector axis. So the length to the axis must be computed, but it must exceed the specified *Minimum length* described below.
 
 **Type:** Boolean
 
 #### Minimum length
 
-This value is used as the actual length in the case of a fixed length Stem Type and as a minimum where a hanging Stem Type is concerned.
+This value is used as the actual length with a fixed length Stem Type and as a minimum length where a hanging Stem Type is concerned.
 
-For a fixed length Stem Type such as `class mult` and `initial transition`, the value always determines the distance between the root and vine ends of a corresponding Stem.  For a variable length Stem Type (hanging) 
+For a fixed length Stem Type such as `class mult` and `initial transition`, the value always determines the distance between the root and vine ends of a corresponding Stem.
 
-A Stem of this type can never be shorter than this length. This keeps a bend or the Diagram edge from getting too close to the Node face. You wouldn’t want to bend at 90 degrees less than a point away from a Node face, for example.
-
-This value also serves to provide a default distance between the Root and Vine Ends, thus readily establishing the coordinate of the Vine End (assuming the Stem’s Vine end isn’t based on some other factor. In the case of a Tertiary Stem in a Binary Connector, for example, the Vine End will extend out to the nearest normal connector line, thus exceeding the Minimum Length  usually.
+With a variable length stem like `associative mult`, this value prevents the stem from being too short. So an error is produced if there isn't enough distance between the root and the axis contact point. This distance should accommodate any drawn icons or adjacent labels as well as an asthetic, albeit possibly short stem.
 
 **Type:** Distance
