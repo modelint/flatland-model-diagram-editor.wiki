@@ -24,11 +24,11 @@ A description of the purpose and usage of this Stem Type
 
 #### Variable length
 
-Extension determines how the vine end of a connector is determined. For a `class mult` Stem Type, we just draw it the default length which is enough to meet an end of its `binary association` Connector. This is an example of a **fixed** (length) extension.
+For a `class mult` Stem Type, we just draw it the default length which is enough to meet an end of its `binary association` Connector. This is an example of a fixed (non-variable) length Stem Type.
 
-Another example is a Unary Stem such as an `initial transition` in a `state machine` Diagram Type. Here we can just draw the connector a fixed distance away from the `initial state` node.
+Another fixed length example is a Unary Stem such as an `initial transition` in a `state machine` Diagram Type. Here we can just draw the connector a fixed distance away from the `initial state` node.
 
-The vine end is at a variable distance for a [[Ternary Stem]] since it must be drawn from its root on a node face to meet a `binary assoc` Connector axis. In this case the extension is `hanging`. Picture the stem hanging from the attached Connector.
+A [[Ternary Stem]], on the other hand, is drawn from its root on a node face to meet a `binary assoc` Connector axis. So the length to the axis must be computed, but it must exceed the specified *Minimum length* described below.
 
 **Type:** Boolean
 
