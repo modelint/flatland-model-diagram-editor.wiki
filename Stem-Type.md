@@ -30,7 +30,7 @@ Another example is a Unary Stem such as an `initial transition` in a `state mach
 
 The vine end is at a variable distance for a [[Ternary Stem]] since it must be drawn from its root on a node face to meet a `binary assoc` Connector axis. In this case the extension is `hanging`. Picture the stem hanging from the attached Connector.
 
-**Type:** Stem Length `:: [ fixed | variable ]`
+**Type:** Elasticity `:: [ fixed | variable ]`
 
 #### Fixed length
 
