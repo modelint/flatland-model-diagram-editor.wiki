@@ -24,6 +24,12 @@ A description of the purpose and usage of this Stem Type
 
 #### Extension
 
+Extension determines how the vine end of a connector is determined. For a `class mult` Stem Type, we just draw it the default length which is enough to meet an end of its `binary association` Connector. This is an example of a **fixed** (length) extension.
+
+The vine end is at a variable distance for a [[Ternary Stem]] since it must be drawn from its root on a node face to meet a `binary assoc` Connector axis. In this case the extension is `hanging`. Picture the stem hanging from the attached Connector.
+
+Finally, consider a Unary Stem such as an `initial transition` in a `state machine` Diagram Type. Here we can just use a fix
+
 **Type:** Stem Geometry `:: [ free | fixed | hanging ]`
 
 #### Default length
