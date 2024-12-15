@@ -1,15 +1,12 @@
 When you look at an associative relationship on a class diagram, you see a number of places where icons and text may appear. Each such area is defined as a Stem Position.
 
+Here are some example Stem Positions:
+
 [[images/connector-subsystem/10_stem_position.png]]
 
-Here, for example, are some Stem Positions on an example associative relationship on a class diagram:
+In this example we see the `class face` and `association` Stem Positions defined on the `binary assocation` Connectory Type.
 
 
-Defines the characteristics of the portion of a Connector attached to a Node called a ‘Stem’.
-
-In a binary association connector of a class model, for example, there are two `class mult` Stem Types and one `associative mult` Stem Type defined. A transition Connector Type in a state machine diagram defines two Stem Types, `to state` and `from state`.
-
-Characteristics of primary interest are the semantics and notation and any other visual aspects of a Stem.
 
 ### Identifiers
 1. Name + Diagram type
