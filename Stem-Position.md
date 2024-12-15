@@ -17,11 +17,6 @@ Stem Type Names are unique to each Diagram Type by policy.
 
 ### Attributes
 
-#### About
-A description of the purpose and usage of this Stem Type
-
-**Type:** Description
-
 #### Variable length
 
 For a `class mult` Stem Type, we just draw it the default length which is enough to meet an end of its `binary association` Connector. This is an example of a fixed (non-variable) length Stem Type.
