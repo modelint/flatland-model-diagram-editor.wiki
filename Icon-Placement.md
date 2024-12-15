@@ -5,4 +5,4 @@
 
 #### Orientation
 
-**Type:** Root Vine `:: [ root | fine ]`
+**Type:** Root Vine `:: [ root | vine ]`
