@@ -17,12 +17,6 @@ Stem Type Names are unique to each Diagram Type by policy.
 
 ### Attributes
 
-#### Name
-
-Describes the type of Node to which a Stem will be attached such as to state or association class.
-
-**Type:** Stem Type Name, based on Name
-
 #### About
 A description of the purpose and usage of this Stem Type
 
