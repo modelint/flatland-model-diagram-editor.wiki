@@ -15,4 +15,8 @@ So a Line Adjacent Name is either the name of some Connector Type or the name of
 
 ### Attributes
 
-No non-referential attributes.
+#### Name
+
+A descriptive name to characterize purpose or usage.
+
+**Type:** Connector Element Type Name, based on Name
