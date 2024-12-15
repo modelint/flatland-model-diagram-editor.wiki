@@ -17,7 +17,6 @@ Subsystem range range: 50-99
 + [[Free Stem]]
 + [[Icon Placement]]
 + [[Label Placement]]
-+ [[Label Placement Specification]]
 + [[Line Adjacent Name]]
 + [[Name Placement Specification]]
 + [[Stem]]
