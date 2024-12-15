@@ -17,6 +17,12 @@ So a Line Adjacent Name is either the name of some Connector Type or the name of
 
 #### Name
 
-A descriptive name to characterize purpose or usage.
+A descriptive name such as `binary association`, `initial transition`, or `class face`.
 
 **Type:** Connector Element Type Name, based on Name
+
+#### About
+
+Detailed description of the purpose and usage. This information is helpful in the yaml file where the Line Adjacent Name is defined. And rather than leave that in comments, it may be helpful in the future to access that description up while viewing a diagram.
+
+**Type:** Description, based on Text
