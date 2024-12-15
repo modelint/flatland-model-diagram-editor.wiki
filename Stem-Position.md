@@ -1,6 +1,6 @@
 When you look at a Connector such as one defined as a `binary assocation` Connector Type, you see a number of places where icons and text may appear. Each such area is defined as a Stem Position.
 
-[[images/connector-subssytem/10_stem_position.png]]
+[[images/connector-subsystem/10_stem_position.png]]
 
 Here, for example, are some Stem Positions on an example associative relationship on a class diagram:
 
