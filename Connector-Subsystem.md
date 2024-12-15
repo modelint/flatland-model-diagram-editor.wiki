@@ -24,9 +24,9 @@ Subsystem range range: 50-99
 + [[Stem Name]]
 + [[Stem Name Specification]]
 + [[Stem Notation]]
++ [[Stem Position]]
 + [[Stem Semantic]]
 + [[Stem Signification]]
-+ [[Stem Type]]
 + [[Unary Connector]]
 
 
