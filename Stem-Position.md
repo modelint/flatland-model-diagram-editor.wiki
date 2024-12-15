@@ -1,4 +1,6 @@
-When you look at a Connector such as one defined as a `binary assocation` Connector Type, you see a number of places where icons and text may appear. Each such area is defined as a Stem Position. 
+When you look at a Connector such as one defined as a `binary assocation` Connector Type, you see a number of places where icons and text may appear. Each such area is defined as a Stem Position.
+
+Here, for example, are some Stem Positions on an example associative relationship on a class diagram:
 
 
 Defines the characteristics of the portion of a Connector attached to a Node called a ‘Stem’.
