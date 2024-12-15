@@ -8,7 +8,7 @@ In this example we see the `class face` and `association` Stem Positions defined
 
 Not that the same standard position may appear in more than one location on a [[Connector Type]].
 
-When the Connector is drawn, a distinct [[Stem]] will be displayed at each Stem Position, each with its own text and icon.
+When the [[Connector]] is drawn, a distinct [[Stem]] will be displayed at each Stem Position, each with its own text and icon.
 
 ### Identifiers
 1. Name + Diagram type
