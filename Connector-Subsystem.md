@@ -15,6 +15,8 @@ Subsystem range range: 50-99
 + [[Connector Type]]
 + [[Floating Stem]]
 + [[Free Stem]]
++ [[Icon Placement]]
++ [[Label Placement]]
 + [[Label Placement Specification]]
 + [[Line Adjacent Name]]
 + [[Name Placement Specification]]
