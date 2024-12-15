@@ -7,17 +7,6 @@ The Name is unique for each Diagram Type by policy. It seems likely that a name 
 
 ### Attributes
 
-#### Name
-
-The name of the model level relationship such as “Transition” or “Generalization”.
-
-**Type:** Connector Type Name, based on Name
-
-#### About
-
-Describes the purpose and usage of this Connector Type
-
-**Type:** Description, based on Text
 
 #### Geometry
 
