@@ -1,4 +1,4 @@
-When you look at a associative relationship on a class diagram, you see a number of places where icons and text may appear. Each such area is defined as a Stem Position.
+When you look at an associative relationship on a class diagram, you see a number of places where icons and text may appear. Each such area is defined as a Stem Position.
 
 [[images/connector-subsystem/10_stem_position.png]]
 
