@@ -14,4 +14,4 @@ And an `initial transition` Stem Position shows an dark solid circle at the vine
 
 The end of the Stem that is represented with an icon.
 
-**Type:** Root Vine Both `:: [ root | vine | both ]`
+**Type:** Root_Vine_Both `:: [ root | vine | both ]`
