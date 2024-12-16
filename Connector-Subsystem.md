@@ -28,7 +28,6 @@ Subsystem range range: 50-99
 + [[Stem Notation]]
 + [[Stem Position]]
 + [[Stem Semantic]]
-+ [[Stem Signification]]
 + [[Unary Connector]]
 
 
