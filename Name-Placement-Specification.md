@@ -2,6 +2,8 @@ A Diagram Notation may specify that a given Connector Type be named along with t
 
 The name of a Connector is not associated with any particular end of the Connector. In that case you would use a Stem name instead.
 
+[[images/connector-subsystem/10_name_placement_specification.png]]
+
 ### Identifiers
 1. Name + Notation + Diagram type
 
