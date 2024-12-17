@@ -20,7 +20,7 @@ Subsystem range range: 50-99
 + [[Label Placement]]
 + [[Line Adjacent Name]]
 + [[Name Placement Specification]]
-+ [[Semantic Representation]]
++ [[Semantic Expression]]
 + [[Stem]]
 + [[Stem Icon]]
 + [[Stem Label]]
