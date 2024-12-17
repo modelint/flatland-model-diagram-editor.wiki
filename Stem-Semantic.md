@@ -1,4 +1,6 @@
-A Stem Semantic is some notation independent meaning that can be attributed to either end (root/vine) of a Stem. When combined with a Diagram Notation, it may or may not be represented by some visual representation such as an arrow or text.
+A Stem Semantic is a [[Diagram Type]] specific, notation independent meaning that is represented by notation that is either text, graphic or a combination of the two.
+
+ some notation independent meaning that can be attributed to either end (root/vine) of a Stem. When combined with a Diagram Notation, it may or may not be represented by some visual representation such as an arrow or text.
 
 A Stem always has meaning where it attaches to its Node since the connected Node is playing some sort of role (target state, class multiplicity, subclass, etc).
 
