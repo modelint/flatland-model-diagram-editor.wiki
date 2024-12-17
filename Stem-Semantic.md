@@ -8,7 +8,9 @@ We also see an example of the `class face` Stem Position which is used twice on 
 
 [[images/connector-subsystem/10_stem_semantic.png]]
 
-In a given Diagram Notation, a Stem Semantic may or may not require any Symbols or Labels. The from state semantic, for example, is just an undecorated line in xUML. Subclasses in xUML, Starr and Shlaer-Mellor class diagrams are similarly undecorated.
+There's a similar situation in this next example of a `generalization` Connector Type.
+
+The superclass is called out with a Stem Semantic since it has a notation, but there is none for the `subclass face` Stem Position.
 
 [[images/connector-subsystem/20_stem_semantic.png]]
 
