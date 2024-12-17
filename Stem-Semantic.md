@@ -14,13 +14,14 @@ The superclass is called out with a Stem Semantic since it has a notation, but t
 
 [[images/connector-subsystem/20_stem_semantic.png]]
 
-Below are a couple of [[Unary Connector]] examples. In each case the Connector has a single Stem Position encompassing the entire length.
+Below are a couple of [[Unary Connector]] examples. In each case the a single Stem Position encompassing the entire Connector length.
+
+An initial transition is a Unary Connector since it has only one node face attachment. The Stem Semantic is named `initial pseudo state` since that is what the Connector describes. The `to intial state` Stem Position is decorated with an icon on both the root and vine ends.
+
+The `final pseudo state` Stem Semantic is also displayed as a Unary Connector with a `from initial state` Stem Position. Here only the vine end is decorated with an icon.
 
 [[images/connector-subsystem/30_stem_semantic.png]]
 
-On a state machine diagram, for example, the line that touches a state Node (root end) is terminated with an arrow to indicate a target state. The opposing end of the Stem (vine end) is undecorated unless the state Node is an initial state. In this case there is a decoration on each end of the Stem.
-
-In the case of a deletion transition on a state machine diagram, the root end of the Stem attached to the Node is undecorated while its opposite vine end features a dot filled circle.
 
 ### Identifiers
 1. Name
