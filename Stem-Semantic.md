@@ -14,7 +14,7 @@ The superclass is called out with a Stem Semantic since it has a notation, but t
 
 [[images/connector-subsystem/20_stem_semantic.png]]
 
-In some cases, the Stem end away from the Node face (vine end) will also have significance. Usually this is only the case when the Stem is not connected to any other Stem as it is in a Unary Connector.
+Below are a couple of [[Unary Connector]] examples. In each case the Connector has a single Stem Position encompassing the entire length.
 
 [[images/connector-subsystem/30_stem_semantic.png]]
 
