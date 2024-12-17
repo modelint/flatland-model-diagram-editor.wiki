@@ -1,8 +1,10 @@
 A Stem Semantic is a [[Diagram Type]] specific, notation independent meaning that is represented by text, graphic or a combination of the two in at least one [[Diagram Notation]].
 
- some notation independent meaning that can be attributed to either end (root/vine) of a Stem. When combined with a Diagram Notation, it may or may not be represented by some visual representation such as an arrow or text.
+In the example below we have the `target state` Stem Semantic which indicates a transition into some state on a state machine diagram. It is associated with a Stem Position named `to state`. There is another Stem Position named `from state` which has no Stem Semantic because there is no special notation for that meaning.
 
-A Stem always has meaning where it attaches to its Node since the connected Node is playing some sort of role (target state, class multiplicity, subclass, etc).
+The key point here is that a Stem Semantic represents only a meaning for which there exists some kind of notation to display it.
+
+We also see an example of the `class face` Stem Position which is used twice on a `binary association` Connector Type. But a different Stem Semantic is applied in each Stem. Also note that there are two Stems in this example, each corresponding to the same Stem Position.
 
 [[images/connector-subsystem/10_stem_semantic.png]]
 
