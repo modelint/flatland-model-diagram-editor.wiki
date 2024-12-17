@@ -1,4 +1,4 @@
-A Stem Semantic is a [[Diagram Type]] specific, notation independent meaning that is represented by notation that is either text, graphic or a combination of the two.
+A Stem Semantic is a [[Diagram Type]] specific, notation independent meaning that is represented by text, graphic or a combination of the two in at least one [[Diagram Notation]].
 
  some notation independent meaning that can be attributed to either end (root/vine) of a Stem. When combined with a Diagram Notation, it may or may not be represented by some visual representation such as an arrow or text.
 
