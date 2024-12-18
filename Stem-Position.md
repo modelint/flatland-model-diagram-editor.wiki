@@ -17,7 +17,7 @@ Stem Type Names are unique to each Diagram Type by policy.
 
 ### Attributes
 
-#### Variable length
+#### Stretch
 
 For a `class mult` Stem Type, we just draw it the default length which is enough to meet an end of its `binary association` Connector. This is an example of a fixed (non-variable) length Stem Type.
 
@@ -25,7 +25,7 @@ Another fixed length example is a Unary Stem such as an `initial transition` in 
 
 A [[Ternary Stem]] like `associative mult`, on the other hand, is drawn from its root on a node face to meet a `binary assoc` Connector axis. So the length to the axis must be computed, but it must exceed the specified *Minimum length* described below.
 
-**Type:** Boolean
+**Type:** Elasticity `:: [ fixed | hanging | free ]`
 
 #### Minimum length
 
