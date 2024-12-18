@@ -21,9 +21,9 @@ Stem Type Names are unique to each Diagram Type by policy.
 
 For a `class mult` Stem Type, we just draw it the default length which is enough to meet an end of its `binary association` Connector. This is an example of a fixed (non-variable) length Stem Type.
 
-Another fixed length example is a Unary Stem such as an `initial transition` in a `state machine` Diagram Type. Here we can just draw the connector a fixed distance away from the `initial state` node.
+A Unary Stem such as an `initial transition` in a `state machine` Diagram Type could be drawn to different lengths to accommodate whatever Line Adjacent Name might appear nearby.  If it is multiiple lines of text, a longer Unary Stem might be desired. We can default to the minimum length, but the user can specify a longer stem as desired. This is an example of a `free` Elasticity.
 
-A [[Ternary Stem]] like `associative mult`, on the other hand, is drawn from its root on a node face to meet a `binary assoc` Connector axis. So the length to the axis must be computed, but it must exceed the specified *Minimum length* described below.
+A [[Ternary Stem]] like `associative mult`, on the other hand, is drawn from its root on a node face to meet a `binary assoc` Connector axis. So the length to the axis must be computed, but it must exceed the specified *Minimum length* described below. In this case the Elasticity is `hanging` since we can imagine the vine end hanging on a connector axis.
 
 **Type:** Elasticity `:: [ fixed | hanging | free ]`
 
