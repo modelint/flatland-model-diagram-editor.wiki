@@ -74,7 +74,7 @@ By placing one leaf stem (and only one) in a leaf stem group orthogonal to the o
 
 ### Floating stem
 
-It is possible to floating stem opposite a grafted stem on the same branch. Here’s an example:
+It is possible to specify a floating stem opposite a grafted stem on the same branch. Here’s an example:
 
 	nodes
 	    Aircraft 4,2
