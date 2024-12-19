@@ -1,6 +1,6 @@
 _mint.flatland.td.4 / Leon Starr / Version 0.3.1 / 21-4-20_
 
-.
+This subsystem describes the anatomy of a Tree Connector which connects from a position on one trunk Node face to a different position on one or more other branch Node faces. It can be used to express a generalization relationship on a class diagram. But there are surely other uses for this type of Connector on other Diagram Types.
 
 Subsystem range range: 150-199
 
