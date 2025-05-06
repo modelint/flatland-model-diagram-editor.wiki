@@ -54,9 +54,9 @@ Therefore, each state machine must be associated with either a class or a relati
 
 Next we specify each event defined on the state machine. Here are the events for our example:
 
-*Note: The signatures are no longer shown next to eent names. They now appear as state signatures
-next to any state name that requires one or more parameters.  Will update the example later, but
-take a look at the [Elevator Case Study](https://github.com/modelint/elevator) *.xsm files for up to date examples.*
+_Note: The signatures are no longer shown next to eent names. They now appear as state signatures_
+_next to any state name that requires one or more parameters.  Will update the example later, but_
+_take a look at the [Elevator Case Study](https://github.com/modelint/elevator) *.xsm files for up to date examples._
 
 
 
